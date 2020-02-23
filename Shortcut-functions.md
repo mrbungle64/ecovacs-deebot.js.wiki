@@ -21,15 +21,18 @@ vacbot.run('SetWaterLevel', level);
 
 ## Functions
 
-| shortcut | arguments |
-| ------- | ------- |
-| Charge | `mode`=`auto`, `action`=`start` |
-| Clean	| |
-| CustomArea | `action`=`start`, area (`x1,y1,x2,y2`), number of cleanings [`1`,`2`] |
-| Edge | |
-| Pause | |
-| PlaySound | |
-| Spot | |
-| SpotArea | `action`=`start`, areas (comma separated) |
-| Stop | |
-| SetWaterLevel | [`1-4`] |
+| shortcut | arguments | remark * |
+| ------- | ------- | ------- |
+| Charge | `mode`=`auto`, `action`=`start` | |
+| Clean	| | |
+| CustomArea | `action`=`start`, `area` (`x1,y1,x2,y2`), `cleanings` [`1`,`2`] | |
+| Edge | | |
+| Pause | | |
+| PlaySound | | `sid`=`0` |
+| Spot | | |
+| SpotArea | `action`=`start`, `area` (comma separated list) | |
+| Stop | | |
+| SetWaterLevel | [`1-4`] | |
+| GetLifeSpan | `component` [`main_brush`,`side_brush`,`filter`] |
+
+*) argument `id` = (ramdom number) required for Deebot Ozmo 930
