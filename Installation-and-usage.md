@@ -1,0 +1,79 @@
+## Installation
+
+	npm install ecovacs-deebot
+
+## Usage
+
+To get started, you'll need to have already set up an Ecovacs account using your smartphone.
+
+Connecting to your vacuum is performed in two steps:
+1. Connect to the HTTP API and retrieve the devices connected to your account
+2. Connect to the XMPP server to send and receive messages to/from your vacuum
+
+Once you have your account setup, step one is to log in:
+```javascript
+const ecovacsDeebot = require('ecovacs-deebot')
+	, EcoVacsAPI = ecovacsDeebot.EcoVacsAPI
+	, VacBot = ecovacsDeebot.VacBot;
+
+// You need to provide a device ID uniquely identifying the
+// machine you're using to connect, the country you're in
+// (which you can for example retrieve from http://ipinfo.io/json).
+// The module exports a countries object which contains a mapping 
+// between country codes and continent codes. If it doesn't appear
+// to work for your continent, try "ww", their world-wide catchall.
+let api = new EcoVacsAPI(device_id, country, continent);
+
+// The account_id is your Ecovacs username.
+// The password_hash is an md5 hash of your Ecovacs password.
+api.connect(account_id, password_hash).then(() => {
+	console.log("Connected!");
+}).catch((e) => {
+	// The Ecovacs API endpoint is not very stable, so
+	// connecting fails randomly from time to time
+	console.error("Failure in connecting!");
+});
+```
+
+This logs you in through the HTTP API and retrieves the required
+access tokens from the server side. This allows you to requests
+the devices linked to your account to prepare connectivity to your
+vacuum.
+
+```javascript
+api.devices().then((devices) => {
+	console.log("Devices:", JSON.stringify(devices));
+	
+	let vacuum = devices[0]; // Selects the first vacuum from your account
+	let vacbot = new VacBot(api.uid, EcoVacsAPI.REALM, api.resource, api.user_access_token, vacuum, continent);
+	vacbot.on("ready", (event) => {
+		console.log("Vacbot ready");
+	});
+});
+```
+
+This connects to your vacuum through the XMPP protocol. Once the
+XMPP session has started the bot will fire a 'ready' event. At
+this point you can request information from your vacuum or send
+actions to it.
+
+There are shortcut functions available to run actions on your bot.
+```javascript
+vacbot.run("Clean", mode, action);
+vacbot.run("SpotArea", mode, action, area);
+vacbot.run("CustomArea", mode, action, map_position, cleanings);
+vacbot.run("Edge");
+vacbot.run("Spot");
+vacbot.run("Stop");
+vacbot.run("Pause");
+vacbot.run("Charge");
+vacbot.run("GetCleanState");
+vacbot.run("GetChargeState");
+vacbot.run("GetBatteryState");
+vacbot.run("PlaySound");
+vacbot.run('GetLifeSpan', 'main_brush');
+vacbot.run('GetLifeSpan', 'side_brush');
+vacbot.run('GetLifeSpan', 'filter');
+vacbot.run('GetWaterLevel');
+vacbot.run('SetWaterLevel', level);
+```
