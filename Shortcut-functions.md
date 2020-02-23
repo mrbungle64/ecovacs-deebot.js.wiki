@@ -1,0 +1,20 @@
+There are shortcut functions available to run actions on your bot.
+```javascript
+vacbot.run("Clean", mode, action);
+vacbot.run("SpotArea", mode, action, area);
+vacbot.run("CustomArea", mode, action, map_position, cleanings);
+vacbot.run("Edge");
+vacbot.run("Spot");
+vacbot.run("Stop");
+vacbot.run("Pause");
+vacbot.run("Charge");
+vacbot.run("GetCleanState");
+vacbot.run("GetChargeState");
+vacbot.run("GetBatteryState");
+vacbot.run("PlaySound");
+vacbot.run('GetLifeSpan', 'main_brush');
+vacbot.run('GetLifeSpan', 'side_brush');
+vacbot.run('GetLifeSpan', 'filter');
+vacbot.run('GetWaterLevel');
+vacbot.run('SetWaterLevel', level);
+```
