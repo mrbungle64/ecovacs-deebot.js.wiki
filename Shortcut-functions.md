@@ -23,7 +23,7 @@ vacbot.run('SetWaterLevel', level);
 
 | shortcut | arguments |
 | ------- | ------- |
-| Charge | `mode`=`auto`, action=`start` |
+| Charge | `mode`=`auto`, `action`=`start` |
 | Clean	| |
 | CustomArea | `action`=`start`, area (`x1,y1,x2,y2`), number of cleanings [`1`,`2`] |
 | Edge | |
