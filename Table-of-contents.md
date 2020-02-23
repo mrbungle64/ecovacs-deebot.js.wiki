@@ -1,5 +1,3 @@
-Table of contents
-
 * Models
 * Clean modes
 * Installation and usage
