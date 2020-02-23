@@ -18,3 +18,18 @@ vacbot.run('GetLifeSpan', 'filter');
 vacbot.run('GetWaterLevel');
 vacbot.run('SetWaterLevel', level);
 ```
+
+## Functions
+
+| shortcut | arguments |
+| ------- | ------- |
+| Charge | `mode`=`auto`, action=`start` |
+| Clean	| |
+| CustomArea | `action`=`start`, area (`x1,y1,x2,y2`), number of cleanings [`1`,`2`] |
+| Edge | |
+| Pause | |
+| PlaySound | |
+| Spot | |
+| SpotArea | `action`=`start`, areas (comma separated) |
+| Stop | |
+| SetWaterLevel | [`1-4`] |
