@@ -1,6 +1,6 @@
 Table of contents
 
 * [[Models]]
+* [[Installation and usage]]
 * [[Clean modes]]
 * [[Shortcut functions]]
-* [[Example apps]]
