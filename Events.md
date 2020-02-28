@@ -9,20 +9,21 @@
 
 ## Deebot Slim 2 (XMPP, XML)
 
-| event | type | attribute | value(s)/range | remark |
-| ------- | --------- | --------- | --------- | --------- |
-| BatteryInfo | | `power` | [`000`-`100`] | |
-| ChargeState | [`going`, `SlotCharging`, `Idle` ] | | |
-| LifeSpan | [`SideBrush`, `DustCaseHeap`] | `val` | `val`: [`0-100`], `total`: `100` | |
+| event | type | attribute | value(s)/range | self-triggering | remark |
+| ------- | --------- | --------- | --------- | --------- | --------- |
+| BatteryInfo | | `power` | [`000`-`100`] | x | |
+| ChargeState | [`going`, `SlotCharging`, `Idle` ] | | | x | | |
+| LifeSpan | [`SideBrush`, `DustCaseHeap`] | `val` | `val`: [`0-100`], `total`: `100` | | |
 
 ## Deebot Ozmo 930 (XMPP, XML)
 
-| event | type | attribute | value(s)/range | remark |
-| ------- | --------- | --------- | --------- | --------- |
-| BatteryInfo | | `power` | [`0`-`100`] | `td` attribute missing |
-| LifeSpan | `Brush` | `left` | `left`: [`0-18000`], `total`: `18000` | |
-| LifeSpan | `SideBrush` | `left` | `left`: [`0-9000`], `total`: `9000` | |
-| LifeSpan | `DustCaseHeap` | `left` | `left`: [`0-7200`], `total`: `7200` | |
-| WaterLevel | | `v` | [`1-4`] | `td` attribute missing |
-| WaterBoxInfo | | `on`  | [`0`,`1`] | |
-| DustCaseST | | `st` | [`0`,`1`] | |
+| event | type | attribute | value(s)/range | self-triggering | remark |
+| ------- | --------- | --------- | --------- | --------- | --------- |
+| BatteryInfo | | `power` | [`0`-`100`] | x | `td` attr. missing |
+| ChargeState | [`going`, `SlotCharging`, `Idle` ] | | | x | | |
+| LifeSpan | `Brush` | `left` | `left`: [`0-18000`], `total`: `18000` | | |
+| LifeSpan | `SideBrush` | `left` | `left`: [`0-9000`], `total`: `9000` | | |
+| LifeSpan | `DustCaseHeap` | `left` | `left`: [`0-7200`], `total`: `7200` | | |
+| WaterLevel | | `v` | [`1-4`] | | `td` attr. missing |
+| WaterBoxInfo | | `on`  | [`0`,`1`] | x | |
+| DustCaseST | | `st` | [`0`,`1`] | x | |
