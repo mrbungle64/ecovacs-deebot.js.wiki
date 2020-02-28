@@ -11,7 +11,7 @@
 
 | event | type | attribute | value(s)/range | self-triggering | remark |
 | ------- | --------- | --------- | --------- | --------- | --------- |
-| BatteryInfo | | `power` | [`000`-`100`] | x | |
+| BatteryInfo | | `power` | [`000`-`100`] | | |
 | ChargeState | [`going`, `SlotCharging`, `Idle` ] | | | x | | |
 | LifeSpan | [`SideBrush`, `DustCaseHeap`] | `val` | `val`: [`0-100`], `total`: `100` | | |
 
@@ -19,7 +19,7 @@
 
 | event | type | attribute | value(s)/range | self-triggering | remark |
 | ------- | --------- | --------- | --------- | --------- | --------- |
-| BatteryInfo | | `power` | [`0`-`100`] | x | `td` attr. missing |
+| BatteryInfo | | `power` | [`0`-`100`] | | `td` attr. missing |
 | ChargeState | [`going`, `SlotCharging`, `Idle` ] | | | x | | |
 | LifeSpan | `Brush` | `left` | `left`: [`0-18000`], `total`: `18000` | | |
 | LifeSpan | `SideBrush` | `left` | `left`: [`0-9000`], `total`: `9000` | | |
