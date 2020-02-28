@@ -1,6 +1,18 @@
+| event | value(s)/range |
+| ------- | ------- | 
+| CleanReport | [`auto`, `stop`, `border`, `spot`, `SpotArea`, `singleroom`, `going`] |
+| ChargeState | [`going`, `slot_charging`, `idle`, ] |
+| BatteryInfo | [`0`-`100`] |
+
+| event | type |
+| ------- | --------- |
+| LifeSpan | [`Brush`, `brush`] |
+| LifeSpan | [`SideBrush`, `side_brush`, `sideBrush`] |
+| LifeSpan | [`DustCaseHeap`, `dust_case_heap`, `heap`] |
+
 ## Deebot Ozmo 930
 
-| event | type | attribute | value(s) |
+| event | type | attribute | value(s)/range |
 | ------- | --------- | --------- | --------- |
 | LifeSpan | `Brush` | `left` | `left`: [`0-18000`], `total`: `18000` |
 | LifeSpan | `SideBrush` | `left` | `left`: [`0-9000`], `total`: `9000` |
