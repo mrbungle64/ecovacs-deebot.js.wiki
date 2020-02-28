@@ -2,7 +2,7 @@
 | ------- | ------- |
 | BatteryInfo | |
 | CleanReport | [`auto`, `stop`, `border`, `spot`, `SpotArea`, `singleroom`, `going`] |
-| ChargeState | [`going`, `slot_charging`, `idle`, ] |
+| ChargeState | [`Going`, `SlotCharging`, `Idle`, ] |
 | LifeSpan | [`Brush`, `brush`] |
 | LifeSpan | [`SideBrush`, `side_brush`, `sideBrush`] |
 | LifeSpan | [`DustCaseHeap`, `dust_case_heap`, `heap`] |
