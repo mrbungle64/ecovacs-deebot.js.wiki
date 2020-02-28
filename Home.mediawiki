@@ -3,4 +3,5 @@ Table of contents
 * [[Models]]
 * [[Installation and usage]]
 * [[Clean modes]]
+* [[Events]]
 * [[Shortcut functions]]
