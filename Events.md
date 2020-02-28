@@ -10,7 +10,7 @@
 | LifeSpan | [`SideBrush`, `side_brush`, `sideBrush`] |
 | LifeSpan | [`DustCaseHeap`, `dust_case_heap`, `heap`] |
 
-## Deebot Ozmo 930
+## Deebot Ozmo 930 (XMPP, XML)
 
 | event | type | attribute | value(s)/range |
 | ------- | --------- | --------- | --------- |
