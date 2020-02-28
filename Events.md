@@ -1,11 +1,11 @@
-| event | value(s)/range |
-| ------- | ------- | 
-| CleanReport | [`auto`, `stop`, `border`, `spot`, `SpotArea`, `singleroom`, `going`] |
-| ChargeState | [`going`, `slot_charging`, `idle`, ] |
-| BatteryInfo | [`0`-`100`] |
+| event | attribute / value range |
+| ------- | ------- |
+| BatteryInfo | `power` = [`0`-`100`] |
 
 | event | type |
 | ------- | --------- |
+| CleanReport | [`auto`, `stop`, `border`, `spot`, `SpotArea`, `singleroom`, `going`] |
+| ChargeState | [`going`, `slot_charging`, `idle`, ] |
 | LifeSpan | [`Brush`, `brush`] |
 | LifeSpan | [`SideBrush`, `side_brush`, `sideBrush`] |
 | LifeSpan | [`DustCaseHeap`, `dust_case_heap`, `heap`] |
