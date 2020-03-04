@@ -1,4 +1,4 @@
-|WaterBoxInfo||
+|WaterBoxInfo|[[Deebot Ozmo 930]]|
 |-|-|
 |type|-|
 |attribute|`on`|
