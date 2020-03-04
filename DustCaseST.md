@@ -1,6 +1,6 @@
 ## DustCaseST
 
-||standard|
+|||
 |-|-|
 |type|-|
 |attribute|`st`|
