@@ -7,7 +7,7 @@
 | [[LifeSpan]] | [`SideBrush`, `side_brush`, `sideBrush`] | |
 | [[LifeSpan]] | [`DustCaseHeap`, `dust_case_heap`, `heap`] | |
 
-## Deebot Slim 2 (XMPP, XML)
+## [[Deebot Slim 2]]
 
 | event | type | attribute | value(s)/range | self-triggering |
 | ------- | --------- | --------- | --------- | --------- |
@@ -15,7 +15,7 @@
 | [[ChargeState]] | [`going`, `SlotCharging`, `Idle` ] | | | x | |
 | [[LifeSpan]] | [`SideBrush`, `DustCaseHeap`] | `val` | `val`: [`0-100`], `total`: `100` | |
 
-## Deebot Ozmo 930 (XMPP, XML)
+## [[Deebot Ozmo 930]]
 
 | event | type | attribute | value(s)/range | self-triggering |
 | ------- | --------- | --------- | --------- | --------- |
