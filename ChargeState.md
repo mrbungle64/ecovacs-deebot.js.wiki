@@ -4,3 +4,4 @@
 |attribute|-|
 |self-triggering|**yes**|
 |remark|-|
+|models|[[Deebot Ozmo 930]]|
