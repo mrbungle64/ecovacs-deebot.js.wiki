@@ -3,7 +3,6 @@
 |attributes|`left`, `total`|
 |self-triggering|**no**|
 |remark|-|
-|models|[[Deebot Ozmo 930]]|
 
 ### [[Deebot Ozmo 930]]
 | type | left | total |
