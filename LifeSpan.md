@@ -1,10 +1,11 @@
-|LifeSpan||
+|LifeSpan|[[Deebot Ozmo 930]]|
 |-|-|
 |attributes|`left`, `total`|
 |self-triggering|**no**|
 |remark|-|
 |models|[[Deebot Ozmo 930]]|
 
+### [[Deebot Ozmo 930]]
 | type | left | total |
 |-|-|-|
 | `Brush`| [`0-18000`] | `18000` |
