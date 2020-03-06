@@ -52,9 +52,6 @@ api.devices().then((devices) => {
 });
 ```
 
-This connects to your vacuum through the XMPP protocol. Once the
-XMPP session has started the bot will fire a 'ready' event. At
-this point you can request information from your vacuum or send
-actions to it.
+This connects to your vacuum. Once the session has started the bot will fire a 'ready' event. At this point you can request information from your vacuum or send actions to it.
 
 There are [[shortcut functions]] available to run actions on your bot.
