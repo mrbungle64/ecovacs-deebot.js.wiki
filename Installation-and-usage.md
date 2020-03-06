@@ -55,3 +55,71 @@ api.devices().then((devices) => {
 This connects to your vacuum. Once the session has started the bot will fire a 'ready' event. At this point you can request information from your vacuum or send actions to it.
 
 There are [[shortcut functions]] available to run actions on your bot.
+
+## Example
+A simple usage might go something like this:
+
+```javascript
+const ecovacsDeebot = require('ecovacs-deebot')
+	, EcoVacsAPI = ecovacsDeebot.EcoVacsAPI
+	, VacBot = ecovacsDeebot.VacBot
+	, nodeMachineId = require('node-machine-id')
+	, http = require('http')
+	, countries = ecovacsDeebot.countries;
+
+let account_id = "email@domain.com"
+	, password = "a1b2c3d4"
+	, password_hash = EcoVacsAPI.md5(password)
+	, device_id = EcoVacsAPI.md5(nodeMachineId.machineIdSync())
+	, country = null
+	, continent = null;
+  
+httpGetJson('http://ipinfo.io/json').then((json) => {
+	country = json['country'].toLowerCase();
+	continent = countries[country.toUpperCase()].continent.toLowerCase();
+	
+	let api = new EcoVacsAPI(device_id, country, continent);
+	
+	api.connect(account_id, password_hash).then(() => {
+		api.devices().then((devices) => {
+			let vacuum = devices[0];
+			let vacbot = api.getVacBot(api.uid, EcoVacsAPI.REALM, api.resource, api.user_access_token, vacuum, continent);
+			vacbot.on("ready", (event) => {
+				vacbot.run("BatteryState");
+				vacbot.run("Clean");
+				setTimeout(() => {
+					vacbot.run("Stop");
+					vacbot.run("Charge");
+				}, 60000);
+				
+				vacbot.on("BatteryInfo", (battery) => {
+					console.log("Battery level: %d\%", Math.round(battery*100));
+				});
+			});
+			vacbot.connect_and_wait_until_ready();
+		});
+	}).catch((e) => {
+		console.error("Failure in connecting!");
+	});
+});
+
+function httpGetJson(url) {
+	return new Promise((resolve, reject) => {
+		http.get(url, (res) => {
+			res.setEncoding('utf8');
+			let rawData = '';
+			res.on('data', (chunk) => { rawData += chunk; });
+			res.on('end', function(){
+				try {
+					const json = JSON.parse(rawData);
+					resolve(json);
+				} catch (e) {
+					reject(e);
+				}
+			});
+		}).on('error', (e) => {
+			reject(e);
+		});
+	});
+}
+```
