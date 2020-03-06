@@ -1,11 +1,28 @@
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* [[Clean]]
+  * [[Edge]]
+  * [[Spot]]
+  * [[Pause]]
+  * [[Resume]]
+  * [[Stop]]
+  * [[SpotArea]]
+  * [[CustomArea]]
+* [[Charge]]
+* [[GetDeviceInfo]]
+* [[Relocate]]
+* [[GetCleanState]]
+* [[GetChargeState]]
+* [[GetBatteryState]]
+* [[GetLifeSpan]]
+* [[SetTime]]
+* [[GetCleanSpeed]]
+* [[GetError]]
+* [[SetCleanSpeed]]
+* [[SetWaterLevel]]
+* [[GetWaterInfo]]
+* [[GetPosition]]
+* [[GetPos]]
+* [[GetChargerPos]]
+* [[PlaySound]]
+* [[GetNetInfo]]
+* [[GetCurrentMapName]]
+* [[GetFirmwareVersion]]
