@@ -7,3 +7,5 @@ Table of contents
 * [[Shortcut functions]]
 
 Additional information for Ozmo 950 devices can be found [here](https://github.com/boriswerner/ecovacs-API-docs/wiki).
+
+Further documentation of the protocol is available [here](https://github.com/bmartin5692/sucks/blob/master/protocol.md).
