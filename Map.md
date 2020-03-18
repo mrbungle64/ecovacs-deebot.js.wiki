@@ -2,7 +2,7 @@
 
 
 ## Events
-Following events are emitted by the library (examples, see below):
+Following events are emitted by the library and contain JSON as message (examples, see below):
 
 | Event              | Description                                        | Ozmo 950 command (on/report events are also considered) |
 |--------------------|----------------------------------------------------|---------------------------------------------------------|
