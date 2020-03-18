@@ -6,7 +6,7 @@ Following events are emitted by the library and contain JSON as message (example
 
 | Event              | Description                                        | Ozmo 950 command (on/report events are also considered) |
 |--------------------|----------------------------------------------------|---------------------------------------------------------|
-| MapInfo            | available maps (max. 2 for Ozmo 950)               | getCachedMapInfo                                        |
+| Maps               | available maps (max. 2 for Ozmo 950)               | getCachedMapInfo                                        |
 | MapSpotAreas       | available spotAreas per map (as array)             | getMapSet type='ar'                                     |
 | MapSpotAreaInfo    | details of one spotArea                            | getMapSubSet type='ar'                                  |
 | MapVirtualWalls    | available virtual walls and no go zones (as array) | getMapSet type='vw'                                     |
