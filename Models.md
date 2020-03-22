@@ -1,21 +1,20 @@
-## These models work to full extent
-* [[Deebot Slim 2]]
-* [[Deebot Ozmo 930]]
+### Supported models
+* [[Deebot Slim 2]] (XMPP)
+* [[Deebot Ozmo 930]] (XMPP)
+* [[Deebot Ozmo 950]] (MQTT/JSON)
 
-## These models work to almost full extent
+### Theses models are known to work
 * [[Deebot 601]]
-* [[Deebot 710/711]]
-* [[Deebot 900/901]]
-* [[Deebot Ozmo 610]]
-* [[Deebot Ozmo 950]]
+* [[Deebot 710/711]] (MQTT/XML)
+* [[Deebot 900/901]] (MQTT/XML)
+* [[Deebot Ozmo 610]] (MQTT/XML)
+* [[Deebot Ozmo 900]] (MQTT/XML)
 
-## These models should work to (almost) full extent
+### These models should work
 * [[Deebot N79T]]
-* [[Deebot 600/605]]
-* [[Deebot Ozmo 960]] (not tested)
-
-## These models should work partially
-* [[Deebot Ozmo 900]]
+* [[Deebot M88]] (XMPP)
+* [[Deebot 501]]
+* [[Deebot 600/605]] (MQTT/XML)
 
 ## What is working in detail
 
@@ -24,7 +23,10 @@
 | model | filter | main_brush | side_brush |
 | - | - | - | - |
 | [[Deebot Slim 2]] | x | n/a | x |
+| [[Deebot 710/711]] | x | x | x |
+| [[Deebot 900/901]] | x | x | x |
 | [[Deebot Ozmo 610]] | x | x | x |
+| [[Deebot Ozmo 900]] | x | x | x |
 | [[Deebot Ozmo 930]] | x | x | x |
 | [[Deebot Ozmo 950]] | x | x | x |
 
