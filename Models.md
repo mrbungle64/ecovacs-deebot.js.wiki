@@ -4,7 +4,7 @@
 * [[Deebot Ozmo 950]] (MQTT/JSON)
 
 ### Theses models are known to work
-* [[Deebot 601]]
+* [[Deebot 601]] (XMPP)
 * [[Deebot 710/711]] (MQTT/XML)
 * [[Deebot 900/901]] (MQTT/XML)
 * [[Deebot Ozmo 610]] (MQTT/XML)
