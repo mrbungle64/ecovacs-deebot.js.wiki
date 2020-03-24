@@ -23,16 +23,16 @@ MapInfo
 		"mapID": "1260001067",
 		"mapIndex": 0,
 		"mapStatus": 1,
-		"mapIsCurrentMap": 0,
-		"mapIsBuilt": 1,
+		"mapIsCurrentMap": false,
+		"mapIsBuilt": true,
 		"mapName": "EG"
 	},
 	{
 		"mapID": "1307200506",
 		"mapIndex": 1,
 		"mapStatus": 1,
-		"mapIsCurrentMap": 1,
-		"mapIsBuilt": 1,
+		"mapIsCurrentMap": true,
+		"mapIsBuilt": false,
 		"mapName": "OG"
 	}]
 }
