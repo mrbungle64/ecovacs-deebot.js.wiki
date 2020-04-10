@@ -5,6 +5,7 @@ Table of contents
 * [[Clean modes]]
 * [[Events]]
 * [[Shortcut functions]]
+* [[Feature requests]]
 
 Additional information for Ozmo 950 devices can be found [here](https://github.com/boriswerner/ecovacs-API-docs/wiki).
 
