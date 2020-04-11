@@ -6,5 +6,3 @@
 |[Clean logs](https://github.com/mrbungle64/ecovacs-deebot.js/issues/9)|Get clean logs|in progress|
 |Move commands|Implement move commands|in progress|
 |Schedules|Get and  set schedules||
-|Save areas|Implement opportunity to save areas||
-|Area specific values|Implement opportunity to set different cleaning power and water level for areas||
