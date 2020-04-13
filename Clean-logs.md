@@ -9,6 +9,7 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 ## Commands
 
 |name|endpoints|attributes|
+|-|-|-|
 |`GetCleanLogs`|IOTDEVMANAGERAPI|`count`|
 |`GetCleanLogs`|LGLOGAPI||
 
