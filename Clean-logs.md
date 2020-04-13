@@ -15,13 +15,15 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 
 ## Attributes
 
-|key|IOTDEVMANAGERAPI|LGLOGAPI|
-|-|-|-|
-|id||id|
-|timestamp|s|ts|
-|length|l|last|
-|squareMeters|a|area|
-|imageURL||imageUrl|
-|type||type|
-|trigger|t||
-|stopReason|f|stopReason|
+|key|IOTDEVMANAGERAPI|LGLOGAPI|type|
+|-|-|-|-|
+|id||id|-|
+|timestamp|s|ts|unix timestamp|
+|length|l|last|integer|
+|squareMeters|a|area|integer|
+|imageURL||imageUrl|url|
+|type||type|string|
+|trigger|t||string|
+|stopReason|f|stopReason|string|
+|-||aiavoid|boolean (?)|
+|-||aitypes|array|
