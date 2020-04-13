@@ -3,6 +3,7 @@ Table of contents
 * [[Models]]
 * [[Installation and usage]]
 * [[Clean modes]]
+* [[Clean logs]]
 * [[Events]]
 * [[Shortcut functions]]
 * [[Feature requests]]
