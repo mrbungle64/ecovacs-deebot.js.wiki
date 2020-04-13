@@ -18,10 +18,10 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |key|IOT_API|LOG_API|type|format|
 |-|-|-|-|-|
 |id||id|string|`did@somenumber@resource`|
-|timestamp|s|ts|unix timestamp||
+|timestamp|s|ts|integer|unix timestamp|
 |lastTime|l|last|integer|number of seconds|
 |squareMeters|a|area|integer|number of square meters|
-|imageUrl||imageUrl|URL||
+|imageUrl||imageUrl|string|URL|
 |type||type|string|[clean mode](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Clean-modes#mode)|
 |-|t||string||
 |stopReason|f|stopReason|string||
