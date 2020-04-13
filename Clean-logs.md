@@ -1,17 +1,17 @@
 ## Endpoints
 
 You can receive clean logs by calling two different [endpoints](https://github.com/bmartin5692/sucks/blob/master/protocol.md#https) of Ecovacs API servers:
-|short|constant|endpoint|device type|response type|Maps|
-|-|-|-|-|-|-|
-|IOT_API|IOTDEVMANAGERAPI|iot/devmanager.do|XMPP, MQTT|XML||
-|LOG_API|LGLOGAPI|lg/log.do|MQTT|JSON|x|
+|short|constant|endpoint|device type|response type|
+|-|-|-|-|-|
+|IOT_API|IOTDEVMANAGERAPI|iot/devmanager.do|XMPP, MQTT|XML|
+|LOG_API|LGLOGAPI|lg/log.do|MQTT|JSON|
 
 ## Commands
 
-|name|endpoints|attributes|
-|-|-|-|
-|`GetCleanLogs`|IOT_API|`count`|
-|`GetCleanLogs`|LOG_API||
+|name|endpoints|attributes|maps|
+|-|-|-|-|
+|`GetCleanLogs`|IOT_API|`count`||
+|`GetCleanLogs`|LOG_API||x|
 
 ## Attributes
 
