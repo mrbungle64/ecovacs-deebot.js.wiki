@@ -21,8 +21,8 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |timestamp|s|ts|unix timestamp||
 |lastTime|l|last|integer|number of seconds|
 |squareMeters|a|area|integer|number of square meters|
-|imageUrl||imageUrl|url||
-|type||type|string|[[Clean-modes]]|
+|imageUrl||imageUrl|URL||
+|type||type|string|[clean mode](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Clean-modes#mode)|
 |-|t||string||
 |stopReason|f|stopReason|string||
 |-||aiavoid|boolean (?)||
