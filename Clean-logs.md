@@ -19,9 +19,9 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |-|-|-|-|
 |id||id|string|
 |timestamp|s|ts|unix timestamp|
-|length|l|last|integer|
+|lastTime|l|last|integer|
 |squareMeters|a|area|integer|
-|imageURL||imageUrl|url|
+|imageUrl||imageUrl|url|
 |type||type|string|
 |trigger|t||string|
 |stopReason|f|stopReason|string|
