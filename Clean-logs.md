@@ -17,7 +17,7 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 
 |key|IOTDEVMANAGERAPI|LGLOGAPI|type|
 |-|-|-|-|
-|id||id|-|
+|id||id|string|
 |timestamp|s|ts|unix timestamp|
 |length|l|last|integer|
 |squareMeters|a|area|integer|
