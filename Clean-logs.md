@@ -23,7 +23,7 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |squareMeters|a|area|integer|
 |imageUrl||imageUrl|url|
 |type||type|string|
-|trigger|t||string|
+|-|t||string|
 |stopReason|f|stopReason|string|
 |-||aiavoid|boolean (?)|
 |-||aitypes|array|
