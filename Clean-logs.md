@@ -6,6 +6,12 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |IOTDEVMANAGERAPI|iot/devmanager.do|XMPP, MQTT|XML||
 |LGLOGAPI|lg/log.do|MQTT|JSON|x|
 
+## Commands
+
+|name|endpoints|attributes|
+|`GetCleanLogs`|IOTDEVMANAGERAPI|`count`|
+|`GetCleanLogs`|LGLOGAPI||
+
 ## Attributes
 
 |key|IOTDEVMANAGERAPI|LGLOGAPI|
