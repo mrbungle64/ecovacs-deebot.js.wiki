@@ -2,6 +2,8 @@ Status if the dustbox is installed.
 
 Currently it's only working for [[Deebot Ozmo 930]] and [[Deebot Ozmo 710/711]].
 
+For [[Deebot Slim 2]] and [[Deebot 900/901]] it's not possible to get that information.
+
 |DustCaseST|[[Deebot Ozmo 930]]|[[Deebot Ozmo 710/711]]|
 |-|-|-|
 |type|-|-|
