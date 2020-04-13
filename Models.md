@@ -8,7 +8,6 @@
 * [[Deebot 601]] (MQTT/XML)
 * [[Deebot 610]] (XMPP)
 * [[Deebot 710/711]] (MQTT/XML)
-* [[Deebot 900/901]] (MQTT/XML)
 * [[Deebot Ozmo 610]] (MQTT/XML)
 * [[Deebot Ozmo 900]] (MQTT/XML)
 
