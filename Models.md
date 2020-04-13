@@ -60,7 +60,7 @@
 | [[Deebot Slim 2]] | x | x | n/a | n/a | | x |
 | [[Deebot 600/601/605]] | x | x | | | | |
 | [[Deebot 710/711]] | x | x | n/a | n/a | | |
-| [[Deebot 900/901]] | x | x | n/a | n/a | - | x |
+| [[Deebot 900/901]] | x | x | n/a | n/a | n/a | x |
 | [[Deebot Ozmo 610]] | x | x | x | | | |
 | [[Deebot Ozmo 900]] | | | | | | |
 | [[Deebot Ozmo 930]] | x | x | x | x | x | x |
