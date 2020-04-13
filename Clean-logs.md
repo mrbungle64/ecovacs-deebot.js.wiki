@@ -1,3 +1,5 @@
+## Endpoints
+
 You can receive clean logs by calling two different [endpoints](https://github.com/bmartin5692/sucks/blob/master/protocol.md#https) of Ecovacs API servers:
 |constant|endpoint|device type|response type|Maps|
 |-|-|-|-|-|
