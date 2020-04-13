@@ -12,5 +12,7 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |timestamp|s|ts|
 |length|l|last|
 |squareMeters|a|area|
-|imageURL||imageURL|
+|imageURL||imageUrl|
 |type||type|
+|trigger|t||
+|stopReason|f|stopReason|
