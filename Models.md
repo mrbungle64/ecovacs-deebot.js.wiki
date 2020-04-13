@@ -1,5 +1,6 @@
 ### Supported models
 * [[Deebot Slim 2]] (XMPP)
+* [[Deebot 900/901]] (MQTT/XML)
 * [[Deebot Ozmo 930]] (XMPP)
 * [[Deebot Ozmo 950]] (MQTT/JSON)
 
@@ -16,6 +17,7 @@
 * [[Deebot M88]] (XMPP)
 * [[Deebot 501]]
 * [[Deebot 600/605]] (MQTT/XML)
+* [[Deebot Ozmo 920]] (MQTT/JSON)
 
 ## What is working in detail
 
