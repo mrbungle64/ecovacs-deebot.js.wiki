@@ -1,3 +1,7 @@
-|Deebot Slim 2||
+|property||
 |-|-|
+|name|Deebot Slim 2|
 |type|XMPP/XML|
+|remote control|x|
+|laser|-|
+|camera|-|
