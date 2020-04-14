@@ -29,8 +29,27 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |-||aitypes|array||
 
 ### stopReason
+#### LOG_API (Ozmo 950 only)
 |stopReason|traffic light color in app|text in app|
 |-|-|-|
 |1|green|Cleaning complete|
 |2|green|Cleaning has been ended manually|
 |3|orange|Cleaning has been ended|
+
+#### IOT_API
+|value|stop reason|
+|-|-|
+|s|CLEAN_SUCCESSFUL|
+|r|BATTERY_LOW|
+|a|STOPPED_BY_APP|
+|i|STOPPED_BY_IR|
+|b|STOPPED_BY_BUTTON|
+|w|STOPPED_BY_WARNING|
+|f|STOPPED_BY_NO_DISTURB|
+|m|STOPPED_BY_CLEARMAP|
+|n|STOPPED_BY_NO_PATH|
+|u|STOPPED_BY_NOT_IN_MAP|
+|v|STOPPED_BY_VIRTUAL_WALL|
+|wc|WIRE_CHARGING|
+|aq|STOPPED_BY_AIR_SPOT|
+|aqd|STOPPED_BY_AIR_AUTO|
