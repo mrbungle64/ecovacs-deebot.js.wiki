@@ -24,6 +24,13 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |imageUrl||imageUrl|string|URL|
 |type||type|string|[clean mode](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Clean-modes#mode)|
 |-|t||string||
-|stopReason|f|stopReason|string||
+|stopReason|f|stopReason|integer|see below|
 |-||aiavoid|boolean (?)||
 |-||aitypes|array||
+
+### stopReason
+|stopReason|traffic light color in app|text in app|
+|-|-|-|
+|1|green|Cleaning complete|
+|2|green|Cleaning has been ended manually|
+|3|orange|Cleaning has been ended|
