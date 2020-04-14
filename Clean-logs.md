@@ -23,7 +23,7 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |squareMeters|a|area|integer|number of square meters|
 |imageUrl||imageUrl|string|URL|
 |type||type|string|[clean mode](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Clean-modes#mode)|
-|-|t||string||
+|trigger|t||string|see below|
 |stopReason|f|stopReason|integer|see below|
 |-||aiavoid|boolean (?)||
 |-||aitypes|array||
@@ -50,3 +50,17 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |n|STOPPED_BY_NO_PATH|
 |u|STOPPED_BY_NOT_IN_MAP|
 |v|STOPPED_BY_VIRTUAL_WALL|
+
+### Trigger
+#### IOT_API
+|value|trigger|
+|-|-|
+|a|APP|
+|i|IR|
+|b|BUTTON|
+|s|SCHEDULE|
+|p|SCHEDULE_FROM_APP|
+|q|SCHEDULE_FROM_DEVICE|
+|bp|PAUSE_FROM_BREAK|
+|dnd|PAUSE_FROM_DISTURB|
+|e|ERROR|
