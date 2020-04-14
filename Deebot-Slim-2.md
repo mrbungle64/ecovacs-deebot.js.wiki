@@ -8,3 +8,7 @@
 |mopping|(*)|
 
 (*) yes, but non-controllable
+
+## Known issues
+
+* It's not possible to get information about the dustbox
