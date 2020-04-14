@@ -37,30 +37,33 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |3|orange|Cleaning has been ended|
 
 #### IOT_API
-|value|stop reason|
-|-|-|
-|s|CLEAN_SUCCESSFUL|
-|r|BATTERY_LOW|
-|a|STOPPED_BY_APP|
-|i|STOPPED_BY_IR|
-|b|STOPPED_BY_BUTTON|
-|w|STOPPED_BY_WARNING|
-|f|STOPPED_BY_NO_DISTURB|
-|m|STOPPED_BY_CLEARMAP|
-|n|STOPPED_BY_NO_PATH|
-|u|STOPPED_BY_NOT_IN_MAP|
-|v|STOPPED_BY_VIRTUAL_WALL|
+|value|stop reason (Ecovacs)|stop reason (library)|
+|-|-|-|
+|s|CLEAN_SUCCESSFUL|clean_successful|
+|r|BATTERY_LOW|battery_low|
+|a|STOPPED_BY_APP|stopped_by_app|
+|i|STOPPED_BY_IR|stopped_by_remote_control|
+|b|STOPPED_BY_BUTTON|stopped_by_button|
+|w|STOPPED_BY_WARNING|stopped_by_warning|
+|f|STOPPED_BY_NO_DISTURB|stopped_by_no_disturb|
+|m|STOPPED_BY_CLEARMAP|stopped_by_clearmap|
+|n|STOPPED_BY_NO_PATH|stopped_by_no_path|
+|u|STOPPED_BY_NOT_IN_MAP|stopped_by_not_in_map|
+|v|STOPPED_BY_VIRTUAL_WALL|stopped_by_virtual_wall|
+|wc|WIRE_CHARGING|-|
+|aq|STOPPED_BY_AIR_SPOT|-|
+|aqd|STOPPED_BY_AIR_AUTO|-|
 
 ### Trigger
 #### IOT_API
-|value|trigger|
-|-|-|
-|a|APP|
-|i|IR|
-|b|BUTTON|
-|s|SCHEDULE|
-|p|SCHEDULE_FROM_APP|
-|q|SCHEDULE_FROM_DEVICE|
-|bp|PAUSE_FROM_BREAK|
-|dnd|PAUSE_FROM_DISTURB|
-|e|ERROR|
+|value|trigger (Ecovacs)|trigger (library)|
+|-|-|-|
+|a|APP|app|
+|i|IR|remote_control|
+|b|BUTTON|button|
+|s|SCHEDULE|schedule|
+|p|SCHEDULE_FROM_APP|schedule_from_app|
+|q|SCHEDULE_FROM_DEVICE|schedule_from_device|
+|bp|PAUSE_FROM_BREAK|pause_from_break|
+|dnd|PAUSE_FROM_DISTURB|pause_from_disturb|
+|e|ERROR|error|
