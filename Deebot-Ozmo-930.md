@@ -1,3 +1,8 @@
-|Deebot Ozmo 930||
+|property||
 |-|-|
-|type|XMPP/XML|
+|name|Deebot Ozmo 930|
+|type|XMPP|
+|remote control|-|
+|laser|x|
+|camera|-|
+|mopping|x|
