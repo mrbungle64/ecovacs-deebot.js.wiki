@@ -5,3 +5,6 @@
 |remote control|x|
 |laser|-|
 |camera|-|
+|mopping|(*)|
+
+(*) yes, but non-controllable
