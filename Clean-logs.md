@@ -50,6 +50,3 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |n|STOPPED_BY_NO_PATH|
 |u|STOPPED_BY_NOT_IN_MAP|
 |v|STOPPED_BY_VIRTUAL_WALL|
-|wc|WIRE_CHARGING|
-|aq|STOPPED_BY_AIR_SPOT|
-|aqd|STOPPED_BY_AIR_AUTO|
