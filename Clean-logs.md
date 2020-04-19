@@ -27,6 +27,8 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 |stopReason|f|stopReason|integer|see below|
 |-||aiavoid|boolean (?)||
 |-||aitypes|array||
+|totalTimeString|-|-|string|`hour`h `minutes`m `seconds`s|
+|date|-|-|string|date string|
 
 ### stopReason
 #### LOG_API (Ozmo 950 only)
