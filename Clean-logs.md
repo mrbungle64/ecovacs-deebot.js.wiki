@@ -17,18 +17,30 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 
 |key|IOT_API|LOG_API|type|format|
 |-|-|-|-|-|
-|id||id|string|`did@somenumber@resource`|
+|id|*|id|string|`did@somenumber@resource`|
 |timestamp|s|ts|integer|unix timestamp|
 |lastTime|l|last|integer|number of seconds|
 |squareMeters|a|area|integer|number of square meters|
-|imageUrl||imageUrl|string|URL|
-|type||type|string|[clean mode](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Clean-modes#mode)|
-|trigger|t||string|see below|
+
+*) generated
+
+#### Optional attributes
+
+|key|IOT_API|LOG_API|type|format|
+|-|-|-|-|-|
+|imageUrl|-|imageUrl|string|URL|
+|type|-|type|string|[clean mode](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Clean-modes#mode)|
+|trigger|t|-|string|see below|
 |stopReason|f|stopReason|integer|see below|
-|-||aiavoid|boolean (?)||
-|-||aitypes|array||
 |totalTimeString|-|-|string|`hour`h `minutes`m `seconds`s|
 |date|-|-|string|date string|
+
+#### Not in use
+
+|key|IOT_API|LOG_API|type|format|
+|-|-|-|-|-|
+|-||aiavoid|boolean (?)||
+|-||aitypes|array||
 
 ### stopReason
 #### LOG_API (Ozmo 950 only)
