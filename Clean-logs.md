@@ -39,8 +39,8 @@ You can receive clean logs by calling two different [endpoints](https://github.c
 
 |key|IOT_API|LOG_API|type|format|
 |-|-|-|-|-|
-|-||aiavoid|boolean (?)||
-|-||aitypes|array||
+|-|-|aiavoid|boolean (?)||
+|-|-|aitypes|array||
 
 ### stopReason
 #### LOG_API (Ozmo 950 only)
