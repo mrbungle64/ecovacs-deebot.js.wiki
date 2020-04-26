@@ -9,7 +9,7 @@
 sid has to be a number, not a string. (If provided as string, the bot plays "I am here" sound regardless of the string content).
 
 # Available Sound IDs
-Initial list for D900 series from https://github.com/Ligio/ozmo/blob/master/protocol.md#sounds
+Initial list for Deebot 900 series from https://github.com/Ligio/ozmo/blob/master/protocol.md#sounds
 
 950 verified with german bot (by https://github.com/boriswerner/)
 * "..." means there is text missing (I was lazy at the end)
@@ -17,7 +17,7 @@ Initial list for D900 series from https://github.com/Ligio/ozmo/blob/master/prot
 * "(unknown)" means it is not tested
 * "(available, translation not known)" means that the sound is available but the translation is not known
 
-**SID**|**Verified with D900 and Ozmo 930**|**Verified with 950**|**German message (950)**
+**SID**|**Verified with Deebot 900/901 and Deebot Ozmo 930**|**Verified with 950**|**German message (950)**
 -----|-----|-----|-----
 0|Startup Music Chime|Startup Music Chime|Startup Music Chime
 3|I Am Suspended|I Am Suspended|Roboter ist ausgeschaltet
