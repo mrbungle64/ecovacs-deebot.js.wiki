@@ -26,8 +26,8 @@ Initial list for D900 series from https://github.com/Ligio/ozmo/blob/master/prot
 6|Please Install Dust Bin|Please Install Dust Bin|Setzen Sie den Staubbehälter ein
 17|Chime / Beep|Chime / Beep|Chime / Beep
 18|My Battery Is Low|My Battery Is Low|Der Akkustand ist niedrig
-20|(unknown)|I am charging|Ich werde gerade aufgeladen
-24|(unknown)|My battery is low, suspending|Der Akkustand ist niedrig, Roboter wird ausgeschaltet
+20|N/A|I am charging|Ich werde gerade aufgeladen
+24|N/A|My battery is low, suspending|Der Akkustand ist niedrig, Roboter wird ausgeschaltet
 29|Please power me on before charging|Please power me on before charging|Vollgeladen, bitte einschalten
 30|I Am Here|I Am Here|Ich bin hier
 31|Brush is tangled please clean my brush|Brush is tangled please clean my brush|Bürste hat sich verknotet, reinigen Sie die Bürste
@@ -53,16 +53,16 @@ Initial list for D900 series from https://github.com/Ligio/ozmo/blob/master/prot
 86|Cleaning is complete returning to the charging dock|N/A|N/A
 89|LDS Malfunction please try to tap the LDS|LDS Malfunction please try to tap the LDS|Störung des Laserdistanzsensors LDS, versuchen sie auf den LDS zu tippen
 90|I am upgrading please wait|I am upgrading please wait|Aktualisierung wird durchgeführt, bitte warten
-101|(unknown)|(available, translation not known)|Das eingegebene Passwort für das Heimnetzwerk ist falsch, bitte versuchen Sie es erneut
-102|(unknown)|(available, translation not known)|Standardeinstellungen werden wiederhergestellt
-103|(unknown)|(available, translation not known)|Reinigung wird gestartet
-104|(unknown)|(available, translation not known)|Reinigung wird gestartet
-105|(unknown)|(available, translation not known)|Positionierung abgeschlossen, ich setze die Reinigung fort
-106|(unknown)|(available, translation not known)|Positionierung abgeschlossen, ich kehre jetzt zur Ladestation zurück
-107|(unknown)|(available, translation not known)|Position ist schwer zu ermitteln, neuer Reinigungsvorgang wird gestartet
-108|(unknown)|(available, translation not known)|Reinigung wird fortgesetzt
-109|(unknown)|(available, translation not known)|Der Akkustand ist zu niedrig, geplante Aufgabe abgebrochen
-110|(unknown)|(available, translation not known)|Wasserstand wurde umgeschaltet
+101|N/A|(available, translation not known)|Das eingegebene Passwort für das Heimnetzwerk ist falsch, bitte versuchen Sie es erneut
+102|N/A|(available, translation not known)|Standardeinstellungen werden wiederhergestellt
+103|N/A|(available, translation not known)|Reinigung wird gestartet
+104|N/A|(available, translation not known)|Reinigung wird gestartet
+105|N/A|(available, translation not known)|Positionierung abgeschlossen, ich setze die Reinigung fort
+106|N/A|(available, translation not known)|Positionierung abgeschlossen, ich kehre jetzt zur Ladestation zurück
+107|N/A|(available, translation not known)|Position ist schwer zu ermitteln, neuer Reinigungsvorgang wird gestartet
+108|N/A|(available, translation not known)|Reinigung wird fortgesetzt
+109|N/A|(available, translation not known)|Der Akkustand ist zu niedrig, geplante Aufgabe abgebrochen
+110|N/A|(available, translation not known)|Wasserstand wurde umgeschaltet
 111|(unknown)|(available, translation not known)|Wasserstand wurde umgeschaltet
 112|(unknown)|(available, translation not known)|Wasserstand wurde umgeschaltet
 113|(unknown)|(available, translation not known)|Wasserstand wurde umgeschaltet
