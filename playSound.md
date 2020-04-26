@@ -17,11 +17,11 @@ Initial list for D900 series from https://github.com/Ligio/ozmo/blob/master/prot
 * "(unknown)" means it is not tested
 * "(available, translation not known)" means that the sound is available but the translation is not known
 
-**SID**|**Verified with D900 series**|**Verified with 950**|**German message (950)**
+**SID**|**Verified with D900 and Ozmo 930**|**Verified with 950**|**German message (950)**
 -----|-----|-----|-----
 0|Startup Music Chime|Startup Music Chime|Startup Music Chime
 3|I Am Suspended|I Am Suspended|Roboter ist ausgeschaltet
-4|Check Driving Wheels|Check Driving Wheels|Überprüfen Sie die Antriebsräder
+4|Check the Driving Wheels|Check Driving Wheels|Überprüfen Sie die Antriebsräder
 5|Please Help Me Out|N/A|N/A
 6|Please Install Dust Bin|Please Install Dust Bin|Setzen Sie den Staubbehälter ein
 17|Chime / Beep|Chime / Beep|Chime / Beep
