@@ -3,7 +3,7 @@
 |GetOnOff|`t`|
 |SetOnOff|`t`, `on`|
 
-|mode|type (set)|Event|
+|mode|'t' (type)|Event|
 |-|-|-|
 |do not disturb|`s`|DoNotDisturbEnabled|
 |continuous cleaning|`g`|ContinuousCleaningEnabled|
