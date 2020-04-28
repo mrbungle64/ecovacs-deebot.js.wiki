@@ -1,3 +1,8 @@
+|command|atributes|
+|-|-|
+|GetOnOff|`t`|
+|SetOnOff|`t`, `on`|
+
 |mode|type (set)|Event|
 |-|-|-|
 |do not disturb|`s`|DoNotDisturbEnabled|
