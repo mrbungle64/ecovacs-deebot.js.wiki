@@ -12,7 +12,6 @@
 See also [[Events]]
 
 Some of the events with different attributes or value range are:
-## [[Deebot Ozmo 930]]
 
 | event | type | attribute | value(s)/range | self-triggering |
 | ------- | --------- | --------- | --------- | --------- |
