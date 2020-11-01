@@ -1,7 +1,3 @@
-## Known issues
-
-* It's not possible to get information about the dustbox
-
 |property||
 |-|-|
 |name|Deebot Slim 2|
@@ -24,3 +20,7 @@ Some of the events with different attributes or value range are:
 | [[BatteryInfo]] | | `power` | [`000`-`100`] | |
 | [[ChargeState]] | [`going`, `SlotCharging`, `Idle` ] | | | x | |
 | [[LifeSpan]] | [`SideBrush`, `DustCaseHeap`] | `val` | `val`: [`0-100`], `total`: `100` | |
+
+## Known issues
+
+* It's not possible to get information about the dustbox
