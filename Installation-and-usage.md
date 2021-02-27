@@ -108,7 +108,7 @@ httpGetJson('http://ipinfo.io/json').then((json) => {
 					console.log("Battery level: %d\%", Math.round(battery*100));
 				});
 			});
-			vacbot.connect_and_wait_until_ready();
+			vacbot.connect();
 		});
 	}).catch((e) => {
 		console.error("Failure in connecting!");
