@@ -1,7 +1,7 @@
 There are shortcut functions available to run actions on your bot.
 ```javascript
 vacbot.run("Clean", mode, action);
-vacbot.run("SpotArea", "start", area);
+vacbot.run("SpotArea", "start", areas);
 vacbot.run("CustomArea", "start", map_position, cleanings);
 vacbot.run("Edge");
 vacbot.run("Spot");
