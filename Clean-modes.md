@@ -1,8 +1,16 @@
 ## mode
-* `auto`, `edge`, `spot`, `spot_area`, `single_room`, `stop`
+* `auto`
+* `edge`
+* `spot`
+* `spot_area`
+* `single_room`
+* `stop`
 
 ## action
-* `start`, `pause`, `resume`, `stop`
+* `start`
+* `pause`
+* `resume`
+* `stop`
 
 ## SpotArea
 
