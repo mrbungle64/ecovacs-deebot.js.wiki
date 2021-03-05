@@ -2,9 +2,8 @@
 * `auto`
 * `edge`
 * `spot`
-* `spot_area`
-* `single_room`
-* `stop`
+* `spotArea`
+* `customArea`
 
 ## action
 * `start`
