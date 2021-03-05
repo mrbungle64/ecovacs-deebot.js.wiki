@@ -1,15 +1,15 @@
 ## mode
-* `auto`
-* `edge`
-* `spot`
-* `spotArea`
-* `customArea`
+* `Clean`
+* `Edge`
+* `Spot`
+* `SpotArea`
+* `CustomArea`
 
 ## action
-* `start`
-* `pause`
-* `resume`
-* `stop`
+* `Stop`
+* `Pause`
+* `Resume`
+* `Charge`
 
 ## SpotArea
 
