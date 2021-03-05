@@ -7,6 +7,12 @@
 2. Start example app:
 
 ```bash
+node app2.js | grep 'LastUsedAreaValues'
+```
+
+or
+
+```bash
 NODE_ENV=dev node app2.js | grep 'LastUsedAreaValues'
 ```
 
@@ -15,7 +21,7 @@ NODE_ENV=dev node app2.js | grep 'LastUsedAreaValues'
 4. Then the coordinates are output in the log. For example:
 
 ```
-[EcovacsMQTT_JSON] LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
+[...] LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
 ```
 
 5. Repeat step 3 for more custom areas
