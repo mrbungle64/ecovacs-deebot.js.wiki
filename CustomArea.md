@@ -1,5 +1,17 @@
 # Usage
 
+## Command
+
+```js
+vacbot.run("CustomArea", "start", map_position, cleanings);
+```
+
+### map_position
+* comma-separated list of exactly 4 position values for `x1,y1,x2,y2` (e.g. `-3975.000000,2280.000000,-1930.000000,4575.000000`)
+
+### cleanings
+* `1`, `2`
+
 ## Retrieve coordinates from log output
 
 1. Install the library and prepare the [example app](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
