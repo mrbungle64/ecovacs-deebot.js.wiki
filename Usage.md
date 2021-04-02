@@ -18,12 +18,14 @@ const nodeMachineId = require('node-machine-id');
 const account_id = "email@domain.com";
 const password = "a1b2c3d4";
 
+const deviceID = 0; // The first vacuum from your account
+
 // You need to provide a device ID uniquely identifying the
 // machine you're using to connect, the country you're in.
 // The module exports a countries object which contains a mapping
 // between country codes and continent codes.
 const countryCode = "de"; // If it doesn't appear to work try "ww", their world-wide catchall.
-const device_id = EcoVacsAPI.md5(nodeMachineId.machineIdSync());
+const device_id = EcoVacsAPI.getDeviceId(nodeMachineId.machineIdSync(), deviceID);
 const continent = ecovacsDeebot.countries[countryCode.toUpperCase()].continent.toLowerCase();
 
 let api = new EcoVacsAPI(device_id, countryCode, continent);
@@ -39,7 +41,7 @@ api.connect(account_id, password_hash).then(() => {
     api.devices().then((devices) => {
         console.log("Devices:", JSON.stringify(devices));
 
-        let vacuum = devices[0]; // Selects the first vacuum from your account
+        let vacuum = devices[deviceID];
         let vacbot = api.getVacBot(api.uid, EcoVacsAPI.REALM, api.resource, api.user_access_token, vacuum, continent);
 
         // Once the session has started the bot will fire a 'ready' event.
