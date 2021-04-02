@@ -35,17 +35,29 @@
 * LifeSpan_main_brush
 * LifeSpan_side_brush
 
-### Map and position data
+### Map data
+
+For further information also check [[this|Map]] article
 
 * Maps
+* MapSpotAreas
+* MapSpotAreaInfo
+* MapVirtualBoundaries
+* MapVirtualBoundaryInfo
+
+#### Position data
+
+* DeebotPosition
+* DeebotPositionCurrentSpotAreaID
+* ChargePosition
+
+#### Other map, position and area data
+
 * CurrentMapIndex
 * CurrentMapMID
 * CurrentMapName
-* DeebotPosition
-* DeebotPositionCurrentSpotAreaID
-* DeebotPositionIsInvalid
-* ChargePosition
 * LastUsedAreaValues
+* DeebotPositionIsInvalid
 
 ### Network
 
