@@ -10,7 +10,8 @@
 
 Table of contents
 
-* [[Installation and usage]]
+* [[Installation]]
+* [[Usage]]
 * [[Clean modes]]
 * [[Clean logs]]
 * [[Shortcut functions]]
