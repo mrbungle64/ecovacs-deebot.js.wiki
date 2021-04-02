@@ -1,5 +1,3 @@
-# Map
-
 ## Events
 
 Following events are emitted by the library and contain JSON as message (examples, see below):
@@ -7,10 +5,10 @@ Following events are emitted by the library and contain JSON as message (example
 | Event                  | Description                                        | Ozmo 950 command (on/report events are also considered) |
 |------------------------|----------------------------------------------------|---------------------------------------------------------|
 | Maps                   | available maps (max. 2 for Ozmo 950)               | getCachedMapInfo                                        |
-| MapSpotAreas           | available spotAreas per map (as array)             | getMapSet type='`ar`'                                   |
-| MapSpotAreaInfo        | details of a single spotArea                       | getMapSubSet type='`ar`'                                |
-| MapVirtualBoundaries   | available virtual boundaries per map (as array)    | getMapSet type=['`vw`','`mw`']                          |
-| MapVirtualBoundaryInfo | details of a single virtual boundary               | getMapSubSet type=['`vw`','`mw`']                       |
+| MapSpotAreas           | available spotAreas per map (as array)             | getMapSet type="ar"                                     |
+| MapSpotAreaInfo        | details of a single spotArea                       | getMapSubSet type="ar"                                  |
+| MapVirtualBoundaries   | available virtual boundaries per map (as array)    | getMapSet type=["vw", "mw"]                             |
+| MapVirtualBoundaryInfo | details of a single virtual boundary               | getMapSubSet type=["vw", "mw"]                          |
 
 ## Example event messages
 
