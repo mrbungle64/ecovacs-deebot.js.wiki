@@ -35,6 +35,7 @@ vacbot.run("GetSleepStatus");
 ### Cleaning log and consumable
 
 ```javascript
+vacbot.run("GetCleanLogs");
 vacbot.run("GetCleanSum");
 vacbot.run("GetLifeSpan", "main_brush");
 vacbot.run("GetLifeSpan", "side_brush");
@@ -46,14 +47,16 @@ vacbot.run("ResetLifeSpan", "filter");
 
 ### Voice and sound
 
+You can find a list of soundIDs [here](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/playSound#available-sound-ids).
+
 ```javascript
-vacbot.run("PlaySound");
+vacbot.run("PlaySound"); // soundID = 0 "startup music chime"
 vacbot.run("PlaySound", soundID);
 vacbot.run("GetVolume");
 vacbot.run("SetVolume", volume);
 ```
 
-### Map data and boundaries
+### Position, map data and boundaries
 
 ```javascript
 vacbot.run("GetMaps");
@@ -65,6 +68,14 @@ vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
 vacbot.run("GetPosition");
 vacbot.run("GetChargerPos");
+vacbot.run("Relocate");
+```
+
+### Vacuum power
+
+```javascript
+vacbot.run("GetCleanSpeed");
+vacbot.run("SetCleanSpeed", level);
 ```
 
 ### Mopping and waterbox
@@ -79,8 +90,6 @@ vacbot.run("GetWaterBoxInfo");
 
 ```javascript
 vacbot.run("GetNetInfo");
-vacbot.run("GetCleanSpeed");
-vacbot.run("SetCleanSpeed", level);
 vacbot.run("GetOnOff", "do_not_disturb");
 vacbot.run("GetOnOff", "continuous_cleaning");
 vacbot.run("GetOnOff", "silence_voice_report");
@@ -89,5 +98,4 @@ vacbot.run("SetOnOff", "continuous_cleaning", value);
 vacbot.run("SetOnOff", "silence_voice_report", value);
 vacbot.run("GetAutoEmpty");
 vacbot.run("SetAutoEmpty", value);
-vacbot.run("Relocate");
 ```
