@@ -78,13 +78,15 @@ vacbot.run("Relocate"); // send command to relocate position
 ```javascript
 vacbot.run("GetMaps"); // retrieve map data
 vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
-vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various information for a spot area
+vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various data for a spot area
 vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
-vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID); // retrieve various information for a virtual boundary
+vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID); // retrieve various data for a virtual boundary
 // boundaryType:
 //  "vw" = virtual wall
 //  "mw" = no-mop-zone
 vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
+// boundaryCoordinates are passed as a string with a comma-separated list of boundaries (x, y pairs), formatted like an array.
+// example: "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
 ```
 
