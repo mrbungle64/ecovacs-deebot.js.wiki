@@ -12,10 +12,12 @@ Table of contents
 
 * [[Installation]]
 * [[Usage]]
+* [[Example apps]]
 * [[Shortcut functions]]
 * [[Events]]
 * [[Clean modes]]
 * [[Clean logs]]
-* [[Maps]]
+* [[Map]]
+* [[Changelog (archive)]]
 
 Further documentation of the protocol is available [here](https://github.com/bmartin5692/sucks/blob/master/protocol.md).
