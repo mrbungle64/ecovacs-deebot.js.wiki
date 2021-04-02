@@ -1,5 +1,3 @@
-## Usage
-
 To get started, you'll need to have already set up an Ecovacs account using your smartphone.
 
 Connecting to your vacuum is performed in two steps:
