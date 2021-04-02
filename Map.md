@@ -69,6 +69,11 @@ MapVirtualBoundaries
 	{
 		"mapVirtualBoundaryID":"9",
 		"mapVirtualBoundaryType":"vw"
+	}],
+	"mapNoMopZones":
+	[{
+		"mapVirtualBoundaryID":"12",
+		"mapVirtualBoundaryType":"mw"
 	}]
 }
 
