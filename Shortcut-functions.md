@@ -80,10 +80,10 @@ vacbot.run("GetMaps"); // retrieve map data
 vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
 vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various data for a spot area
 vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
-vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID); // retrieve various data for a virtual boundary
 // boundaryType:
 //  "vw" = virtual wall
 //  "mw" = no-mop-zone
+vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID, boundaryType); // retrieve various data for a virtual boundary
 vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
 // boundaryCoordinates are passed as a string with a comma-separated list of boundaries (x, y pairs), formatted like an array.
 // example: "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"
