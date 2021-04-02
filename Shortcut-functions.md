@@ -88,6 +88,8 @@ vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
 // boundaryCoordinates are passed as a string with a comma-separated list of boundaries (x, y pairs), formatted like an array.
 // example: "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
+// "RenameSpotArea" works only with a few models (e.g. OZMO 930)
+vacbot.run("RenameSpotArea", mapSetID, mapSpotAreaID, name)
 ```
 
 ### Vacuum power
