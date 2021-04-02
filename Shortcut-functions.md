@@ -73,23 +73,34 @@ vacbot.run("GetChargerPos"); // retrieve charging position
 vacbot.run("Relocate"); // send command to relocate position
 ```
 
-### Map data and boundaries
+### Map data, spot areas and virtual boundaries
 
 ```javascript
 vacbot.run("GetMaps"); // retrieve map data
 vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
-vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various data for a spot area
 vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
-// boundaryType:
-//  "vw" = virtual wall
-//  "mw" = no-mop-zone
-vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID, boundaryType); // retrieve various data for a virtual boundary
-vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
-// boundaryCoordinates are passed as a string with a comma-separated list of boundaries (x, y pairs), formatted like an array.
+```
+
+#### Spot areas
+
+```javascript
+vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various data for a spot area
+vacbot.run("RenameSpotArea", mapSetID, spotAreaID, name) // works only with a few models (e.g. OZMO 930)
+```
+
+#### Virtual boundaries
+
+boundaryType:
+* "vw" = virtual wall
+* "mw" = no-mop-zone
+
+```javascript
+vacbot.run("GetVirtualBoundaryInfo", mapID, boundaryID, boundaryType); // retrieve various data for a virtual boundary
+vacbot.run("DeleteVirtualBoundary", mapID, boundaryID, boundaryType); // delete a virtual boundary
+// boundaryCoordinates are passed as a string with a comma-separated 
+// list of boundaries (x, y pairs), formatted like an array.
 // example: "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
-// "RenameSpotArea" works only with a few models (e.g. OZMO 930)
-vacbot.run("RenameSpotArea", mapSetID, mapSpotAreaID, name)
 ```
 
 ### Vacuum power
