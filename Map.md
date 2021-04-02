@@ -37,7 +37,8 @@ MapSpotAreas
 {
 	"mapID": "1307200506",
 	"mapSetID": "207",
-	"mapSpotAreas": [{
+	"mapSpotAreas":
+	[{
 		"mapSpotAreaID": "2"
 	},
 	{
@@ -60,7 +61,8 @@ MapSpotAreaInfo
 MapVirtualBoundaries
 {
 	"mapID":"1675619197",
-	"mapVirtualWalls": [{
+	"mapVirtualWalls":
+	[{
 		"mapVirtualBoundaryID":"8",
 		"mapVirtualBoundaryType":"vw"
 	},
