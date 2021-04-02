@@ -12,8 +12,8 @@ Table of contents
 
 * [[Installation]]
 * [[Usage]]
+* [[Shortcut functions]]
 * [[Clean modes]]
 * [[Clean logs]]
-* [[Shortcut functions]]
 
 Further documentation of the protocol is available [here](https://github.com/bmartin5692/sucks/blob/master/protocol.md).
