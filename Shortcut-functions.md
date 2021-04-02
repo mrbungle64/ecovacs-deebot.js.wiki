@@ -1,35 +1,61 @@
 There are shortcut functions available to run actions on your bot.
+
+### Cleaning
+
 ```javascript
 vacbot.run("Clean", mode, action);
 vacbot.run("SpotArea", "start", areas);
 vacbot.run("CustomArea", "start", boundaryCoordinates, numberOfCleanings);
 vacbot.run("Edge");
 vacbot.run("Spot");
+```
+
+### Various control commands
+
+```javascript
+vacbot.run("Charge");
 vacbot.run("Stop");
 vacbot.run("Pause");
 vacbot.run("Resume");
-vacbot.run("Charge");
+vacbot.run("MoveBackward");
+vacbot.run("MoveForward");
+vacbot.run("MoveLeft");
+vacbot.run("MoveRight");
+```
+
+### Retrieve states
+
+```javascript
 vacbot.run("GetCleanState");
 vacbot.run("GetChargeState");
 vacbot.run("GetBatteryState");
+vacbot.run("GetSleepStatus");
+```
+
+### Cleaning log and consumable
+
+```javascript
 vacbot.run("GetCleanSum");
-vacbot.run("PlaySound");
-vacbot.run("PlaySound", soundID);
-vacbot.run("GetVolume");
-vacbot.run("SetVolume", volume);
-vacbot.run("GetNetInfo");
 vacbot.run("GetLifeSpan", "main_brush");
 vacbot.run("GetLifeSpan", "side_brush");
 vacbot.run("GetLifeSpan", "filter");
 vacbot.run("ResetLifeSpan", "main_brush");
 vacbot.run("ResetLifeSpan", "side_brush");
 vacbot.run("ResetLifeSpan", "filter");
-vacbot.run("GetSleepStatus");
-vacbot.run("GetCleanSpeed");
-vacbot.run("SetCleanSpeed", level);
-vacbot.run("GetWaterLevel");
-vacbot.run("SetWaterLevel", level);
-vacbot.run("GetWaterBoxInfo");
+```
+
+### Voice and sound
+
+```javascript
+vacbot.run("PlaySound");
+vacbot.run("PlaySound", soundID);
+vacbot.run("GetVolume");
+vacbot.run("SetVolume", volume);
+```
+
+### Map data and boundaries
+
+```javascript
 vacbot.run("GetMaps");
 vacbot.run("GetSpotAreas", mapID);
 vacbot.run("GetSpotAreaInfo", mapID, spotAreaID);
@@ -39,6 +65,22 @@ vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
 vacbot.run("GetPosition");
 vacbot.run("GetChargerPos");
+```
+
+### Mopping and waterbox
+
+```javascript
+vacbot.run("GetWaterLevel");
+vacbot.run("SetWaterLevel", level);
+vacbot.run("GetWaterBoxInfo");
+```
+
+### Various other commands
+
+```javascript
+vacbot.run("GetNetInfo");
+vacbot.run("GetCleanSpeed");
+vacbot.run("SetCleanSpeed", level);
 vacbot.run("GetOnOff", "do_not_disturb");
 vacbot.run("GetOnOff", "continuous_cleaning");
 vacbot.run("GetOnOff", "silence_voice_report");
@@ -47,10 +89,5 @@ vacbot.run("SetOnOff", "continuous_cleaning", value);
 vacbot.run("SetOnOff", "silence_voice_report", value);
 vacbot.run("GetAutoEmpty");
 vacbot.run("SetAutoEmpty", value);
-vacbot.run("MoveBackward");
-vacbot.run("MoveForward");
-vacbot.run("MoveLeft");
-vacbot.run("MoveRight");
-vacbot.run("MoveTurnAround");
 vacbot.run("Relocate");
 ```
