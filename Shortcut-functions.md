@@ -22,23 +22,23 @@ vacbot.run("Resume"); // resume if paused
 #### Manual control
 
 Please note:
-Each command is executed only 1 time by the Ecovacs API.
-You must first execute another command before the command can be executed the next time.
+- Each command is executed only 1 time by the Ecovacs API.
+- You must first execute another command before the command can be executed the next time.
 
 ```javascript
 vacbot.run("MoveBackward");
-vacbot.run("MoveForward");
 vacbot.run("MoveLeft");
 vacbot.run("MoveRight");
+vacbot.run("MoveForward");
 ```
 
 ### Retrieve states
 
 ```javascript
-vacbot.run("GetCleanState");
-vacbot.run("GetChargeState");
-vacbot.run("GetBatteryState");
-vacbot.run("GetSleepStatus");
+vacbot.run("GetCleanState"); // retrieve the cleaning status
+vacbot.run("GetChargeState"); // retrieve the charging status
+vacbot.run("GetBatteryState"); // retrieve the battery level
+vacbot.run("GetSleepStatus"); // retrieve info if the vacuum is in sleeping mode
 ```
 
 ### Cleaning log and consumable
@@ -68,19 +68,19 @@ vacbot.run("SetVolume", volume); // value range: 0-10
 ### Position
 
 ```javascript
-vacbot.run("GetPosition"); // Retrieve current position of the vacuum
-vacbot.run("GetChargerPos"); // Retrieve charging position
-vacbot.run("Relocate"); // Send command to relocate position
+vacbot.run("GetPosition"); // retrieve current position of the vacuum
+vacbot.run("GetChargerPos"); // retrieve charging position
+vacbot.run("Relocate"); // send command to relocate position
 ```
 
 ### Map data and boundaries
 
 ```javascript
-vacbot.run("GetMaps"); // Retrieve map data
-vacbot.run("GetSpotAreas", mapID); // Retrieve spot areas
-vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // Retrieve various information for a spot area
-vacbot.run("GetVirtualBoundaries", mapID); // Retrieve virtual boundaries
-vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID); // Retrieve various information for a virtual boundary
+vacbot.run("GetMaps"); // retrieve map data
+vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
+vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various information for a spot area
+vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
+vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID); // retrieve various information for a virtual boundary
 // boundaryType:
 //  "vw" = virtual wall
 //  "mw" = no-mop-zone
@@ -91,16 +91,16 @@ vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
 ### Vacuum power
 
 ```javascript
-vacbot.run("GetCleanSpeed"); // Vacuum power
+vacbot.run("GetCleanSpeed"); // retrieve vacuum power value
 vacbot.run("SetCleanSpeed", level); // value range: 1-4
 ```
 
 ### Mopping and waterbox
 
 ```javascript
-vacbot.run("GetWaterLevel"); // Mopping water amount
+vacbot.run("GetWaterLevel"); // retrieve mopping water amount
 vacbot.run("SetWaterLevel", level); // value range: 1-4
-vacbot.run("GetWaterBoxInfo"); // Retrieve info if waterbox is installed
+vacbot.run("GetWaterBoxInfo"); // retrieve info if waterbox is installed
 ```
 
 ### Various other commands
@@ -118,6 +118,6 @@ vacbot.run("SetOnOff", "silence_voice_report", value); // 0 = off, 1 = on
 #### Auto empty station
 
 ```javascript
-vacbot.run("GetAutoEmpty");
+vacbot.run("GetAutoEmpty"); // retrieve info if auto empty is enabled
 vacbot.run("SetAutoEmpty", value); // 0 = disabled, 1 = enabled
 ```
