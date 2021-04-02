@@ -62,49 +62,57 @@ You can find a list of soundIDs [here](https://github.com/mrbungle64/ecovacs-dee
 vacbot.run("PlaySound"); // soundID = 0 "startup music chime"
 vacbot.run("PlaySound", soundID);
 vacbot.run("GetVolume");
-vacbot.run("SetVolume", volume);
+vacbot.run("SetVolume", volume); // value range: 0-10
 ```
 
-### Position, map data and boundaries
+### Position
 
 ```javascript
-vacbot.run("GetMaps");
-vacbot.run("GetSpotAreas", mapID);
-vacbot.run("GetSpotAreaInfo", mapID, spotAreaID);
-vacbot.run("GetVirtualBoundaries", mapID);
-vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID);
+vacbot.run("GetPosition"); // Retrieve current position of the vacuum
+vacbot.run("GetChargerPos"); // Retrieve charging position
+vacbot.run("Relocate"); // Send command to relocate position
+```
+
+### Map data and boundaries
+
+```javascript
+vacbot.run("GetMaps"); // Retrieve map data
+vacbot.run("GetSpotAreas", mapID); // Retrieve spot areas
+vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // Retrieve various information for a spot area
+vacbot.run("GetVirtualBoundaries", mapID); // Retrieve virtual boundaries
+vacbot.run("GetVirtualBoundaryInfo", mapID, virtualBoundaryID); // Retrieve various information for a virtual boundary
+// boundaryType:
+//  "vw" = virtual wall
+//  "mw" = no-mop-zone
 vacbot.run("DeleteVirtualBoundary", mapID, virtualBoundaryID, boundaryType);
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
-vacbot.run("GetPosition");
-vacbot.run("GetChargerPos");
-vacbot.run("Relocate");
 ```
 
 ### Vacuum power
 
 ```javascript
-vacbot.run("GetCleanSpeed");
+vacbot.run("GetCleanSpeed"); // Vacuum power
 vacbot.run("SetCleanSpeed", level); // value range: 1-4
 ```
 
 ### Mopping and waterbox
 
 ```javascript
-vacbot.run("GetWaterLevel");
+vacbot.run("GetWaterLevel"); // Mopping water amount
 vacbot.run("SetWaterLevel", level); // value range: 1-4
-vacbot.run("GetWaterBoxInfo");
+vacbot.run("GetWaterBoxInfo"); // Retrieve info if waterbox is installed
 ```
 
 ### Various other commands
 
 ```javascript
 vacbot.run("GetNetInfo");
-vacbot.run("GetOnOff", "do_not_disturb"); // 0 = off, 1 = on
-vacbot.run("GetOnOff", "continuous_cleaning"); // 0 = off, 1 = on
-vacbot.run("GetOnOff", "silence_voice_report"); // 0 = off, 1 = on
-vacbot.run("SetOnOff", "do_not_disturb", value);
-vacbot.run("SetOnOff", "continuous_cleaning", value);
-vacbot.run("SetOnOff", "silence_voice_report", value);
+vacbot.run("GetOnOff", "do_not_disturb");
+vacbot.run("GetOnOff", "continuous_cleaning");
+vacbot.run("GetOnOff", "silence_voice_report");
+vacbot.run("SetOnOff", "do_not_disturb", value); // 0 = off, 1 = on
+vacbot.run("SetOnOff", "continuous_cleaning", value); // 0 = off, 1 = on
+vacbot.run("SetOnOff", "silence_voice_report", value); // 0 = off, 1 = on
 ```
 
 #### Auto empty station
