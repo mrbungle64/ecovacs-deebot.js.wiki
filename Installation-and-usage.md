@@ -105,8 +105,14 @@ httpGetJson('http://ipinfo.io/json').then((json) => {
 				}, 60000);
 				
 				vacbot.on("BatteryInfo", (battery) => {
-					console.log("Battery level: %d\%", Math.round(battery*100));
+					console.log("Battery level: " + Math.round(battery));
 				});
+            			vacbot.on('CleanReport', (value) => {
+                			console.log("Clean status: " + value);
+            			});
+            			vacbot.on('ChargeState', (value) => {
+                			console.log("Charge status: " + value);
+            			});
 			});
 			vacbot.connect();
 		});
