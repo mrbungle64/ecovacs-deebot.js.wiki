@@ -1,13 +1,15 @@
 
 ### Vacuum status
 
-* BatteryInfo
-* ChargeState
-* CleanReport
-* DustCaseInfo
-* RelocationState
-* SleepStatus
-* WaterBoxInfo
+|name|description|
+|-|-|
+|BatteryInfo|Battery level (%)|
+|ChargeState|Charging status|
+|CleanReport|Cleaning status|
+|DustCaseInfo|Indicates if the dust case is installed|
+|RelocationState|Relocation status|
+|SleepStatus|Indicates if the device is in sleeping mode|
+|WaterBoxInfo|Indicates if the water box is installed|
 
 ### Vacuum settings
 
