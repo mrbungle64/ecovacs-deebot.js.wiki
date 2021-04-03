@@ -1,23 +1,25 @@
 
 ### Vacuum status
 
-|name|description|
-|-|-|
-|BatteryInfo|Battery level (%)|
-|ChargeState|Charging status|
-|CleanReport|Cleaning status|
-|DustCaseInfo|Indicates if the dust case is installed|
-|RelocationState|Relocation status|
-|SleepStatus|Indicates if the device is in sleeping mode|
-|WaterBoxInfo|Indicates if the water box is installed|
+|Name|Description|Support|
+|-|-|-|
+|BatteryInfo|Battery level (%)|Should work with all models|
+|ChargeState|Charging status|Should work with all models|
+|CleanReport|Cleaning status|Should work with all models|
+|DustCaseInfo|Indicates if the dust case is installed|Works only with a few models (e.g. OZMO 930)|
+|RelocationState|Relocation status|Should work with most [950 type models](/mrbungle64/ecovacs-deebot.js/wiki/950-type-models-(MQTT-JSON)/)|
+|SleepStatus|Indicates if the device is in sleeping mode|Should work with most models|
+|WaterBoxInfo|Indicates if the water box is installed|Should work with most models with mopping system|
 
 ### Vacuum settings
 
-* CleanSpeed
-* ContinuousCleaningEnabled
-* DoNotDisturbEnabled
-* VoiceReportDisabled
-* WaterLevel
+|Name|Description|Support|
+|-|-|-|
+|CleanSpeed|Vacuum power level|Should work with most models that have different vacuum power level|
+|ContinuousCleaningEnabled|Indicates if continuous cleaning mode is enabled|Should work with some models (tested on Deebot 901 and OZMO 930)|
+|DoNotDisturbEnabled|Indicates if do-not-disturb mode is enabled|Should work with some models (tested on Deebot 901 and OZMO 930)|
+|VoiceReportDisabled|Indicates if voice report is disabled|Should work with some models (untested)|
+|WaterLevel|Mopping water amount|Should work with most models with mopping system|
 
 ### Cleaning log and summary
 
