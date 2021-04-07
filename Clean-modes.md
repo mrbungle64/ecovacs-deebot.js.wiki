@@ -1,15 +1,8 @@
-## mode
-* `Clean`
-* `Edge`
-* `Spot`
-* `SpotArea`
-* `CustomArea`
+## cleaning modes
+* `Clean`, `Edge`, `Spot`, `SpotArea`, `CustomArea`
 
-## action
-* `Stop`
-* `Pause`
-* `Resume`
-* `Charge`
+## actions
+* `Stop`, `Pause`, `Resume`, `Charge`
 
 ## SpotArea
 
@@ -19,7 +12,18 @@
 ## CustomArea
 
 ### map_position
-* comma-separated list of exactly 4 position values for `x1,y1,x2,y2` (e.g. `-3975.000000,2280.000000,-1930.000000,4575.000000`)
+* comma-separated list of exactly 4 position values for `x1,y1,x2,y2` (e.g. `-3975.00,2280.00,-1930.00,4575.00`)
 
 ### cleanings
 * `1`, `2`
+
+## Example code
+
+```js
+vacbot.run("Clean"); // Auto clean the current map/floor
+vacbot.run("Pause"); // Pause the cleaning process
+vacbot.run("SpotArea", "start", "0"); // Clean spot area with ID 0
+vacbot.run("SpotArea", "start", "0,3,7"); // Clean spot areas with IDs 0, 3 and 7
+vacbot.run("CustomArea", "start", "-3975.00,2280.00,-1930.00,4575.00"); // Clean custom area with the specified coords once
+vacbot.run("CustomArea", "start", "-3975.00,2280.00,-1930.00,4575.00", 2); // Clean custom area with the specified coords twice
+```
