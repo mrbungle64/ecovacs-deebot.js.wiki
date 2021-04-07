@@ -5,5 +5,4 @@
 * [[Shortcut functions]]
 * [[Events]]
 * [[Clean modes]]
-* [[Clean logs]]
 * [[Map data]]
