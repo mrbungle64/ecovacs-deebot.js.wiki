@@ -17,7 +17,7 @@ Table of contents
 * [[Events]]
 * [[Clean modes]]
 * [[Clean logs]]
-* [[Map]]
+* [[Map data]]
 * [[Changelog (archive)]]
 
 Further documentation of the protocol is available [here](https://github.com/bmartin5692/sucks/blob/master/protocol.md).
