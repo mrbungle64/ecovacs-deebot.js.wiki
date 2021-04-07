@@ -6,4 +6,4 @@
 * [[Events]]
 * [[Clean modes]]
 * [[Clean logs]]
-* [[Map]]
+* [[Map data]]
