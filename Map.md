@@ -85,3 +85,55 @@ MapVirtualBoundaryInfo
 	"mapVirtualBoundaryCoordinates": "[-1071,-2228,-1071,-4073,-2298,-4073,-2298,-2228]"
 }
 ```
+
+## Example code
+
+First you have to use the shorcut function to retreive the map data:
+
+```js
+vacbot.run("GetMaps");
+```
+
+Then you have to handle the events for using the data of the map (and also the spot areas and virtual boundaries):
+
+```js
+vacbot.on('Maps', (maps) => {
+    console.log('Maps: ' + JSON.stringify(maps));
+    for (const i in maps['maps']) {
+        const mapID = maps['maps'][i]['mapID'];
+        vacbot.run('GetSpotAreas', mapID);
+        vacbot.run('GetVirtualBoundaries', mapID);
+    }
+});
+
+vacbot.on('MapSpotAreas', (spotAreas) => {
+    console.log('MapSpotAreas: ' + JSON.stringify(spotAreas));
+    for (const i in spotAreas['mapSpotAreas']) {
+        const spotAreaID = spotAreas['mapSpotAreas'][i]['mapSpotAreaID'];
+        vacbot.run('GetSpotAreaInfo', spotAreas['mapID'], spotAreaID);
+    }
+});
+
+vacbot.on('MapSpotAreaInfo', (area) => {
+    console.log('MapSpotAreaInfo: ' + JSON.stringify(area));
+});
+
+vacbot.on('MapVirtualBoundaries', (virtualBoundaries) => {
+    console.log('MapVirtualBoundaries: ' + JSON.stringify(virtualBoundaries));
+    const mapID = virtualBoundaries['mapID'];
+    const virtualBoundariesCombined = [...virtualBoundaries['mapVirtualWalls'], ...virtualBoundaries['mapNoMopZones']];
+    const virtualBoundaryArray = [];
+    for (const i in virtualBoundariesCombined) {
+        virtualBoundaryArray[virtualBoundariesCombined[i]['mapVirtualBoundaryID']] = virtualBoundariesCombined[i];
+    }
+    for (const i in virtualBoundaryArray) {
+        const mapVirtualBoundaryID = virtualBoundaryArray[i]['mapVirtualBoundaryID'];
+        const mapVirtualBoundaryType = virtualBoundaryArray[i]['mapVirtualBoundaryType'];
+        vacbot.run('GetVirtualBoundaryInfo', mapID, mapVirtualBoundaryID, mapVirtualBoundaryType);
+    }
+});
+
+vacbot.on('MapVirtualBoundaryInfo', (virtualBoundary) => {
+    console.log('MapVirtualBoundaryInfo: ' + JSON.stringify(virtualBoundary));
+});
+```
