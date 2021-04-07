@@ -1,3 +1,4 @@
+**Table of contents**
 * [[Installation]]
 * [[Usage]]
 * [[Example apps]]
