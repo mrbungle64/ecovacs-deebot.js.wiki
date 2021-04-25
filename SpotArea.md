@@ -1,5 +1,5 @@
 
-## Retrieve current spot area from log output while cleaning
+## Retrieve current spot area ids from log output while cleaning
 
 1. Install the library and prepare the [example app](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
 
