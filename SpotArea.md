@@ -15,7 +15,7 @@ or
 NODE_ENV=dev node app2.js | grep 'CurrentSpotAreaID'
 ```
 
-3. Start a cleaning from mobile app
+3. Start a cleaning
 
 4. Then the current spot area ids are output in the log. For example:
 
