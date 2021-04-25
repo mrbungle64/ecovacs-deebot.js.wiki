@@ -41,7 +41,7 @@
 
 ### Map data
 
-For further information also check [[this|Map]] article
+For further information also check [[this|Map-data]] article
 
 * Maps
 * MapSpotAreas
