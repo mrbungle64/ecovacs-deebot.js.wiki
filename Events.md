@@ -1,3 +1,4 @@
+## Simple events
 
 ### Vacuum status
 
@@ -78,3 +79,29 @@ For further information also check [[this|Map-data]] article
 
 * Error
 * ErrorCode
+
+## Combined events
+
+### LifeSpan
+
+```js
+{
+ "filter": filter,
+ "side_brush": sideBrush,
+ "main_brush": mainBrush
+}
+```
+
+
+### Position
+
+```js
+{
+ 'coords': 'x,y,a',
+ "x": x,
+ "y": y,
+ "a": a, /* angle: 0=facing right, 90 = facing upwards, 180/-180 = facing left, -90 = facing downwards */
+ "invalid": invalid,
+ "spotAreaID": spotAreaID
+}
+```
