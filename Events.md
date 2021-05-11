@@ -24,31 +24,37 @@
 
 ### Cleaning log and summary
 
-* CleanLog
-* CleanLog_lastImageTimestamp
-* CleanLog_lastImageUrl
-* CleanLog_lastSquareMeters
-* CleanLog_lastTimestamp
-* CleanLog_lastTotalTimeString
-* CleanSum_totalNumber
-* CleanSum_totalSeconds
-* CleanSum_totalSquareMeters
+|Name|
+|-|
+|CleanLog|
+|CleanLog_lastImageTimestamp|
+|CleanLog_lastImageUrl|
+|CleanLog_lastSquareMeters|
+|CleanLog_lastTimestamp|
+|CleanLog_lastTotalTimeString|
+|CleanSum_totalNumber|
+|CleanSum_totalSeconds|
+|CleanSum_totalSquareMeters|
 
 ### Life span
 
-* LifeSpan_filter
-* LifeSpan_main_brush
-* LifeSpan_side_brush
+|Name|
+|-|
+|LifeSpan_filter|
+|LifeSpan_main_brush|
+|LifeSpan_side_brush|
 
 ### Map data
 
 For further information also check [[this|Map-data]] article
 
-* Maps
-* MapSpotAreas
-* MapSpotAreaInfo
-* MapVirtualBoundaries
-* MapVirtualBoundaryInfo
+|Name|
+|-|
+|Maps|
+|MapSpotAreas|
+|MapSpotAreaInfo|
+|MapVirtualBoundaries|
+|MapVirtualBoundaryInfo|
 
 #### Position data
 
@@ -62,23 +68,31 @@ For further information also check [[this|Map-data]] article
 
 #### Other map, position and area data
 
-* CurrentMapIndex
-* CurrentMapMID
-* CurrentMapName
-* LastUsedAreaValues
-* DeebotPositionIsInvalid
+|Name|
+|-|
+|CurrentMapIndex|
+|CurrentMapMID|
+|CurrentMapName|
+|LastUsedAreaValues|
+|DeebotPositionIsInvalid|
 
 ### Network
 
-* NetInfoIP
-* NetInfoMAC
-* NetInfoWifiSignal
-* NetInfoWifiSSID
+|Name|
+|-|
+|NetInfoIP|
+|NetInfoMAC|
+|NetInfoWifiSignal|
+|NetInfoWifiSSID|
 
 ### Errors
 
-* Error
-* ErrorCode
+For a full dictionary of error codes see [here](https://github.com/mrbungle64/ecovacs-deebot.js/blob/master/library/errorCodes.js)
+
+|Name|
+|-|
+|ErrorCode|
+|Error|
 
 ## Combined events
 
@@ -168,7 +182,7 @@ For further information also check [[this|Map-data]] article
 
 ```js
 {
-  "error": "NoError: Robot is operational",
-  "code": "0"
+  "error": "NoDustBox: Dust Bin Not installed",
+  "code": "110"
 }
 ```
