@@ -163,3 +163,12 @@ For further information also check [[this|Map-data]] article
   "wifiSignal": "-52"
 }
 ```
+
+### LastError
+
+```js
+{
+  "error": "NoError: Robot is operational",
+  "code": "0"
+}
+```
