@@ -16,7 +16,7 @@
 
 |Name|Description|Support|
 |-|-|-|
-|CleanSpeed|Vacuum power level|Should work with most models that have different vacuum power level|
+|CleanSpeed|Vacuum power level|Should work with most models that have different vacuum power levels|
 |ContinuousCleaningEnabled|Indicates if continuous cleaning mode is enabled|Should work with some models (tested on Deebot 901 and OZMO 930)|
 |DoNotDisturbEnabled|Indicates if do-not-disturb mode is enabled|Should work with some models (tested on Deebot 901 and OZMO 930)|
 |VoiceReportDisabled|Indicates if voice report is disabled|Should work with some models (untested)|
@@ -24,17 +24,17 @@
 
 ### Cleaning log and summary
 
-|Name|
-|-|
-|CleanLog|
-|CleanLog_lastImageTimestamp|
-|CleanLog_lastImageUrl|
-|CleanLog_lastSquareMeters|
-|CleanLog_lastTimestamp|
-|CleanLog_lastTotalTimeString|
-|CleanSum_totalNumber|
-|CleanSum_totalSeconds|
-|CleanSum_totalSquareMeters|
+|Name|Description|Support|
+|-|-|-|
+|CleanLog|JSON data of the last 20 cleanings|Should work with all models|
+|CleanLog_lastImageTimestamp|Timestamp of last cleaning image|Should work with all models with mapping functionality|
+|CleanLog_lastImageUrl|URL of last cleaning image|Should work with all models with mapping functionality|
+|CleanLog_lastSquareMeters|Cleaned area of the last cleaning|Should work with all models|
+|CleanLog_lastTimestamp|Timestamp of the last cleaning|Should work with all models|
+|CleanLog_lastTotalTimeString|Date and time of the last cleaning|Should work with all models|
+|CleanSum_totalNumber|Total number of cleanings|Should work with all models|
+|CleanSum_totalSeconds|Total time in seconds|Should work with all models|
+|CleanSum_totalSquareMeters|Total square meters|Should work with all models|
 
 ### Life span
 
