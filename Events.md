@@ -86,9 +86,9 @@ For further information also check [[this|Map-data]] article
 
 ```js
 {
- "filter": filter,
- "side_brush": sideBrush,
- "main_brush": mainBrush
+  "filter": 65.44444444444444,
+  "sideBrush": 70.55555555555556,
+  "mainBrush": 90.71666666666667
 }
 ```
 
@@ -97,11 +97,22 @@ For further information also check [[this|Map-data]] article
 
 ```js
 {
- 'coords': 'x,y,a',
- "x": x,
- "y": y,
- "a": a, /* angle: 0=facing right, 90 = facing upwards, 180/-180 = facing left, -90 = facing downwards */
- "invalid": invalid,
- "spotAreaID": spotAreaID
+  "coords": "81,373,89",
+  "x": 81,
+  "y": 373,
+  "a": 89, /* angle: 0=facing right, 90 = facing upwards, 180/-180 = facing left, -90 = facing downwards */
+  "invalid": false,
+  "spotAreaID": "0"
+}
+```
+
+### ChargingPosition
+
+```js
+{
+  "coords": "81,373,-90",
+  "x": 81,
+  "y": 373,
+  "a": 89
 }
 ```
