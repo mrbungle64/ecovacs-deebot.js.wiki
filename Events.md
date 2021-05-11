@@ -138,3 +138,26 @@ For further information also check [[this|Map-data]] article
   "totalNumber": 389
 }
 ```
+
+### MoppingSystemInfo
+
+```js
+{
+  "cleanStatus": "pause",
+  "waterInfo": {
+    "enabled": false,
+    "level": 4
+  }
+}
+```
+
+### NetworkInfo
+
+```js
+{
+  "ip": "192.168.179.x",
+  "mac": "XX:XX:XX:XX:XX:XX",
+  "wifiSSID": "SomeRandomWiFiSSID",
+  "wifiSignal": "-52"
+}
+```
