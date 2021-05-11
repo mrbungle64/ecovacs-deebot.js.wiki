@@ -51,9 +51,13 @@ For further information also check [[this|Map-data]] article
 
 #### Position data
 
-* DeebotPosition
-* DeebotPositionCurrentSpotAreaID
-* ChargePosition
+|Name|Description|Support|
+|-|-|-|
+|DeebotPosition|Current position where the bot is located (x, y, angle *)||
+|DeebotPositionCurrentSpotAreaID|Current spot area ID where the bot is located|
+|ChargePosition|Last charging position (x, y, angle *)||
+
+*) angle: 0=facing right, 90 = facing upwards, 180/-180 = facing left, -90 = facing downwards
 
 #### Other map, position and area data
 
