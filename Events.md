@@ -38,11 +38,11 @@
 
 ### Life span
 
-|Name|
-|-|
-|LifeSpan_filter|
-|LifeSpan_main_brush|
-|LifeSpan_side_brush|
+|Name|Description|Support|
+|-|-|-|
+|LifeSpan_filter|Filter lifespan|Should work with all models|
+|LifeSpan_main_brush|Main brush lifespan|Should work with all models that have a main brush|
+|LifeSpan_side_brush|Side brush lifespan|Should work with all models|
 
 ### Map data
 
