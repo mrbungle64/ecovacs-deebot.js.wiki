@@ -116,3 +116,25 @@ For further information also check [[this|Map-data]] article
   "a": 89
 }
 ```
+
+### LastCleanLogs
+
+```js
+{
+  "timestamp": 1620579088,
+  "squareMeters": 38,
+  "totalTime": 1623,
+  "totalTimeFormatted": "0h 27m 03s",
+  "imageUrl": "https://portal-eu.ecouser.net/api/lg/image/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx@xxxxxxxxx@xxxx"
+}
+```
+
+### CleanSum
+
+```js
+{
+  "totalSquareMeters": 3129,
+  "totalSeconds": 162139,
+  "totalNumber": 389
+}
+```
