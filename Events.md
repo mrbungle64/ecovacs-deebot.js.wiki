@@ -100,12 +100,11 @@ For a full dictionary of error codes see [here](https://github.com/mrbungle64/ec
 
 ```js
 {
-  "filter": 65.44444444444444,
-  "sideBrush": 70.55555555555556,
-  "mainBrush": 90.71666666666667
+  "filter": 65.44,
+  "side_brush": 70.56,
+  "main_brush": 90.72
 }
 ```
-
 
 ### Position
 
