@@ -115,8 +115,8 @@ vacbot.run("SetCleanSpeed", level); // value range: 1-4
 
 ```javascript
 vacbot.run("GetWaterLevel"); // retrieve mopping water amount
-vacbot.run("SetWaterLevel", level); // value range: 1-4
-vacbot.run("GetWaterBoxInfo"); // retrieve info if waterbox is installed
+vacbot.run("SetWaterLevel", level); // Water level adjustment - value range: 1-4
+vacbot.run("GetWaterBoxInfo"); // indicates if waterbox is installed
 ```
 
 ### Various other commands
