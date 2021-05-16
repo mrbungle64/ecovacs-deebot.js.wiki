@@ -19,19 +19,6 @@ vacbot.run("Pause");
 vacbot.run("Resume"); // resume if paused
 ```
 
-#### Manual control
-
-Please note:
-- Each command is executed only 1 time by the Ecovacs API.
-- You must first execute another command before the command can be executed the next time.
-
-```javascript
-vacbot.run("MoveBackward");
-vacbot.run("MoveLeft");
-vacbot.run("MoveRight");
-vacbot.run("MoveForward");
-```
-
 ### Retrieve states
 
 ```javascript
@@ -136,4 +123,17 @@ vacbot.run("SetOnOff", "silence_voice_report", value); // 0 = off, 1 = on
 ```javascript
 vacbot.run("GetAutoEmpty"); // retrieve info if auto empty is enabled
 vacbot.run("SetAutoEmpty", value); // 0 = disabled, 1 = enabled
+```
+
+#### Manual control
+
+Please note:
+- Each command is executed only 1 time by the Ecovacs API.
+- You must first execute another command before the command can be executed the next time.
+
+```javascript
+vacbot.run("MoveBackward");
+vacbot.run("MoveLeft");
+vacbot.run("MoveRight");
+vacbot.run("MoveForward");
 ```
