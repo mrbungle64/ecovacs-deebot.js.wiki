@@ -67,6 +67,16 @@ vacbot.run("Relocate"); // send command to relocate position
 vacbot.run("GetMaps"); // retrieve map data
 vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
 vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
+vacbot.run("GetMaps", true); // retrieve combined map data
+```
+
+#### Map image data
+
+These commands currently work on 950 type models only and are classified as experimental for now
+
+```js
+vacbot.run('GetMapImage', mapID, 'outline'); // Get image data for specified map
+vacbot.run('GetMapImage', mapID, 'wifiHeatMap'); // Get image data for WiFi heat map
 ```
 
 #### Spot areas
