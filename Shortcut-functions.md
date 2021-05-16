@@ -47,9 +47,9 @@ vacbot.run("GetSleepStatus"); // retrieve info if the vacuum is in sleeping mode
 vacbot.run("GetCleanLogs");
 vacbot.run("GetCleanSum");
 vacbot.run("GetLifeSpan"); // retrieve combined LifeSpan event
-vacbot.run("GetLifeSpan", "main_brush");
-vacbot.run("GetLifeSpan", "side_brush");
-vacbot.run("GetLifeSpan", "filter");
+vacbot.run("GetLifeSpan", "main_brush"); // deprecated
+vacbot.run("GetLifeSpan", "side_brush"); // deprecated
+vacbot.run("GetLifeSpan", "filter"); // deprecated
 vacbot.run("ResetLifeSpan", "main_brush");
 vacbot.run("ResetLifeSpan", "side_brush");
 vacbot.run("ResetLifeSpan", "filter");
