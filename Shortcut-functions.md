@@ -72,7 +72,7 @@ vacbot.run("GetMaps", true); // retrieve combined map data
 
 #### Map image data
 
-These commands currently work on 950 type models only and are classified as experimental for now
+These commands currently work on [950 type models](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/950-type-models-(MQTT-JSON)) only and are classified as experimental for now
 
 ```js
 vacbot.run('GetMapImage', mapID, 'outline'); // Get image data for specified map
@@ -89,8 +89,8 @@ vacbot.run("RenameSpotArea", mapSetID, spotAreaID, name) // works only with a fe
 #### Virtual boundaries
 
 boundaryType:
-* "vw" = virtual wall
-* "mw" = no-mop-zone
+* `vw` = virtual wall
+* `mw` = no-mop-zone
 
 ```javascript
 vacbot.run("GetVirtualBoundaryInfo", mapID, boundaryID, boundaryType); // retrieve various data for a virtual boundary
