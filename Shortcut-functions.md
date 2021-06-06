@@ -1,5 +1,8 @@
 There are shortcut functions available to run actions on your bot.
 
+Please note that some shortcuts are not working on some models.
+This depends on the feature set of the device and also whether the function has been implemented (correctly) for the model.
+
 ### Cleaning
 
 ```javascript
@@ -49,6 +52,7 @@ You can find a list of soundIDs [here](https://github.com/mrbungle64/ecovacs-dee
 ```javascript
 vacbot.run("PlaySound"); // soundID = 0 "startup music chime"
 vacbot.run("PlaySound", soundID);
+// Volume settings: 950 type devices only
 vacbot.run("GetVolume");
 vacbot.run("SetVolume", volume); // value range: 0-10
 ```
@@ -72,7 +76,7 @@ vacbot.run("GetMaps", true); // retrieve combined map data
 
 #### Map image data
 
-These commands currently work on [950 type models](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/950-type-models-(MQTT-JSON)) only and are classified as experimental for now
+These commands currently work on [950 type models](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/950-type-models-(MQTT-JSON)) only and are classified as experimental for now.
 
 ```js
 vacbot.run('GetMapImage', mapID, 'outline'); // Get image data for specified map
@@ -120,6 +124,9 @@ vacbot.run("GetWaterBoxInfo"); // indicates if waterbox is installed
 
 ```javascript
 vacbot.run("GetNetInfo");
+vacbot.run("EnableDoNotDisturb", "22:00", "08:00"); // 950 type devices
+vacbot.run("EnableDoNotDisturb"); // some other devices
+vacbot.run("DisableDoNotDisturb");
 vacbot.run("GetOnOff", "do_not_disturb");
 vacbot.run("GetOnOff", "continuous_cleaning");
 vacbot.run("GetOnOff", "silence_voice_report");
