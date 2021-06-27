@@ -17,7 +17,7 @@ Add your Ecovacs account information to **app2.js** file
 
 * email / Ecovacs ID
 * password
-* [country code](https://github.com/mrbungle64/ecovacs-deebot.js/blob/master/countries.js)
+* [[country codes]]
 
 ```javascript
 const account_id = "email@domain.com";
