@@ -1,0 +1,30 @@
+## Non 950 type models
+
+### XMPP
+
+* Deebot Slim 2
+* Deebot M88
+* Deebot N79 series
+* Deebot R95MK2
+* Deebot OZMO 610 Series
+* Deebot OZMO 930
+
+### MQTT/XML
+
+* Deebot 600 Series
+* Deebot 710 series
+* Deebot 900 series
+* Deebot OZMO Slim 10
+* Deebot OZMO 900 series
+
+## 950 type models (MQTT/JSON)
+
+* Deebot OZMO 950
+* Deebot OZMO 920
+* Deebot OZMO T5
+* Deebot OZMO T8 series
+* Deebot OZMO T9 series
+* Deebot N3 MAX
+* Deebot N7
+* Deebot N8 series
+* Deebot U2 series
