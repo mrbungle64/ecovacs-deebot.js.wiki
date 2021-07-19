@@ -185,3 +185,53 @@ For a full dictionary of error codes see [here](https://github.com/mrbungle64/ec
   "code": "110"
 }
 ```
+
+### Schedules
+
+```js
+[
+    {
+        "sid": "16162855470839",
+        "cleanCmd":
+        {
+            "type": "auto"
+        },
+        "enabled": false,
+        "weekdays":
+        {
+            "Mon": false,
+            "Tue": false,
+            "Wed": false,
+            "Thu": false,
+            "Fri": false,
+            "Sat": true,
+            "Sun": false
+        },
+        "hour": 17,
+        "minute": 30,
+        "mapID": "1855832123"
+    },
+    {
+        "sid": "16162855470841",
+        "cleanCmd":
+        {
+            "type": "spotArea",
+            "spotAreas": "7,3"
+        },
+        "enabled": true,
+        "weekdays":
+        {
+            "Mon": false,
+            "Tue": false,
+            "Wed": false,
+            "Thu": false,
+            "Fri": false,
+            "Sat": true,
+            "Sun": true
+        },
+        "hour": 15,
+        "minute": 00,
+        "mapID": "1855832123"
+    }
+]
+```
