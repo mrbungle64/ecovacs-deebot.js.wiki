@@ -136,6 +136,7 @@ vacbot.run("SetOnOff", "silence_voice_report", value); // 0 = off, 1 = on
 vacbot.run("EnableAdvancedMode");
 vacbot.run("DisableAdvancedMode");
 vacbot.run("GetAdvancedMode");
+vacbot.run("GetSchedules");
 ```
 
 #### Auto empty station
