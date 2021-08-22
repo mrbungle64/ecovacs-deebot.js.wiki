@@ -11,6 +11,12 @@ vacbot.run("Edge");
 vacbot.run("Spot");
 vacbot.run("SpotArea", "start", areas);
 vacbot.run("CustomArea", "start", boundaryCoordinates, numberOfCleanings);
+// version >= 0.6.2
+vacbot.clean();
+vacbot.edge();
+vacbot.spot();
+vacbot.spotArea(areas);
+vacbot.customArea(boundaryCoordinates, numberOfCleanings);
 ```
 
 ### Various control commands
@@ -20,6 +26,11 @@ vacbot.run("Charge"); // return to charging station
 vacbot.run("Stop");
 vacbot.run("Pause");
 vacbot.run("Resume"); // resume if paused
+// version >= 0.6.2
+vacbot.charge();
+vacbot.stop();
+vacbot.pause(mode); // default mode = 'auto'
+vacbot.resume();
 ```
 
 ### Retrieve states
@@ -55,6 +66,8 @@ vacbot.run("PlaySound", soundID);
 // Volume settings: 950 type devices only
 vacbot.run("GetVolume");
 vacbot.run("SetVolume", volume); // value range: 0-10
+// version >= 0.6.2
+vacbot.playSound(soundID)
 ```
 
 ### Position
