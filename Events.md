@@ -186,7 +186,7 @@ For a full dictionary of error codes see [here](https://github.com/mrbungle64/ec
 }
 ```
 
-### Schedules
+### Schedule
 
 ```js
 [
