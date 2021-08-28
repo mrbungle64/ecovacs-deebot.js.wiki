@@ -150,6 +150,7 @@ vacbot.run("EnableAdvancedMode");
 vacbot.run("DisableAdvancedMode");
 vacbot.run("GetAdvancedMode");
 vacbot.run("GetSchedule");
+vacbot.run('GetError');
 ```
 
 #### Auto empty station
