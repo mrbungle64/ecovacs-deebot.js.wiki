@@ -74,7 +74,7 @@ vacbot.run("Relocate"); // send command to relocate position
 ### Map data, spot areas and virtual boundaries
 
 Please note:
-Some of the commands are classified as experimental for now (e.g. DeleteVirtualBoundary, GetMapImage)
+Some of the commands are classified as experimental for now (e.g. `DeleteVirtualBoundary`, `GetMapImage`)
 
 ```js
 const mapID = '1298761989'; // Example value
