@@ -5,37 +5,36 @@ This depends on the feature set of the device and also whether the function has 
 
 ### Cleaning
 
-```javascript
+```js
 vacbot.run("Clean"); // auto clean
+vacbot.clean(); // version >= 0.6.2
 vacbot.run("Edge");
+vacbot.edge(); // version >= 0.6.2
 vacbot.run("Spot");
+vacbot.spot(); // version >= 0.6.2
+const areas = "0,7"; // Example values
+let boundaryCoordinates = "-3975,2280,-1930,4575"; // Example values
+const numberOfCleanings = 1;
 vacbot.run("SpotArea", "start", areas);
+vacbot.spotArea(areas); // version >= 0.6.2
 vacbot.run("CustomArea", "start", boundaryCoordinates, numberOfCleanings);
-// version >= 0.6.2
-vacbot.clean();
-vacbot.edge();
-vacbot.spot();
-vacbot.spotArea(areas);
-vacbot.customArea(boundaryCoordinates, numberOfCleanings);
+vacbot.customArea(boundaryCoordinates, numberOfCleanings); // version >= 0.6.2
 ```
 
-### Various control commands
-
-```javascript
+#### Various control commands
+```js
 vacbot.run("Charge"); // return to charging station
+vacbot.charge(); // version >= 0.6.2
 vacbot.run("Stop");
+vacbot.stop(); // version >= 0.6.2
 vacbot.run("Pause");
+vacbot.pause(); // version >= 0.6.2
 vacbot.run("Resume"); // resume if paused
-// version >= 0.6.2
-vacbot.charge();
-vacbot.stop();
-vacbot.pause(mode); // default mode = 'auto'
-vacbot.resume();
+vacbot.resume(); // version >= 0.6.2
 ```
 
 ### Retrieve states
-
-```javascript
+```js
 vacbot.run("GetCleanState"); // retrieve the cleaning status
 vacbot.run("GetChargeState"); // retrieve the charging status
 vacbot.run("GetBatteryState"); // retrieve the battery level
@@ -43,8 +42,7 @@ vacbot.run("GetSleepStatus"); // retrieve info if the vacuum is in sleeping mode
 ```
 
 ### Cleaning log and consumable
-
-```javascript
+```js
 vacbot.run("GetCleanLogs");
 vacbot.run("GetCleanSum");
 vacbot.run("GetLifeSpan"); // retrieve combined LifeSpan event
@@ -57,22 +55,18 @@ vacbot.run("ResetLifeSpan", "filter");
 ```
 
 ### Voice and sound
-
-You can find a list of soundIDs [here](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/playSound#available-sound-ids).
-
-```javascript
+```js
 vacbot.run("PlaySound"); // soundID = 0 "startup music chime"
-vacbot.run("PlaySound", soundID);
-// Volume settings: 950 type devices only
+vacbot.run("PlaySound", 30);
+vacbot.playSound(30); // version >= 0.6.2
+// 950 type devices only
 vacbot.run("GetVolume");
+const volume = 7;
 vacbot.run("SetVolume", volume); // value range: 0-10
-// version >= 0.6.2
-vacbot.playSound(soundID)
 ```
 
 ### Position
-
-```javascript
+```js
 vacbot.run("GetPosition"); // retrieve current position of the vacuum
 vacbot.run("GetChargerPos"); // retrieve charging position
 vacbot.run("Relocate"); // send command to relocate position
@@ -80,93 +74,79 @@ vacbot.run("Relocate"); // send command to relocate position
 
 ### Map data, spot areas and virtual boundaries
 
-```javascript
+Please note:
+Some of the commands are classified as experimental for now (e.g. DeleteVirtualBoundary, GetMapImage)
+
+```js
+const mapID = '1298761989'; // Example value
+// See "Please uncomment this code block if you want to use GetMaps cmd" (currently line 76)
 vacbot.run("GetMaps"); // retrieve map data
 vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
 vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
-vacbot.run("GetMaps", true); // retrieve combined map data
+vacbot.run("GetSpotAreaInfo", mapID, '0'); // retrieve various data for a spot area
+vacbot.run("RenameSpotArea", '2', '0', "Dressing room") // works only with a few models (e.g. OZMO 930)
+const boundaryType = 'vw'; // vw = virtual wall, mw = no-mop-zone
+vacbot.run("GetVirtualBoundaryInfo", mapID, '0', boundaryType); // retrieve various data for a virtual boundary
+vacbot.run("DeleteVirtualBoundary", mapID, '0', boundaryType); // delete a virtual boundary
+// boundaryCoordinates are passed as a string with a comma-separated
+// list of boundaries (x, y pairs), formatted like an array.
+boundaryCoordinates = "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"; // Example value
+vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
 ```
 
-#### Map image data
-
-These commands currently work on [950 type models](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/950-type-models-(MQTT-JSON)) only and are classified as experimental for now.
-
+#### Combined map data (recommended)
 ```js
+vacbot.run("GetMaps", true); // retrieve combined map data including map data
+vacbot.run("GetMaps", true, false); // retrieve combined map data without map image
+// Map image data
 vacbot.run('GetMapImage', mapID, 'outline'); // Get image data for specified map
 vacbot.run('GetMapImage', mapID, 'wifiHeatMap'); // Get image data for WiFi heat map
 ```
 
-#### Spot areas
-
-```javascript
-vacbot.run("GetSpotAreaInfo", mapID, spotAreaID); // retrieve various data for a spot area
-vacbot.run("RenameSpotArea", mapSetID, spotAreaID, name) // works only with a few models (e.g. OZMO 930)
-```
-
-#### Virtual boundaries
-
-boundaryType:
-* `vw` = virtual wall
-* `mw` = no-mop-zone
-
-```javascript
-vacbot.run("GetVirtualBoundaryInfo", mapID, boundaryID, boundaryType); // retrieve various data for a virtual boundary
-vacbot.run("DeleteVirtualBoundary", mapID, boundaryID, boundaryType); // delete a virtual boundary
-// boundaryCoordinates are passed as a string with a comma-separated 
-// list of boundaries (x, y pairs), formatted like an array.
-// example: "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"
-vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
-```
-
 ### Vacuum power
-
-```javascript
+```js
 vacbot.run("GetCleanSpeed"); // retrieve vacuum power value
-vacbot.run("SetCleanSpeed", level); // value range: 1-4
+vacbot.run("SetCleanSpeed", 2); // Power adjustment - value range 1-4 (but varies from model to model)
 ```
 
 ### Mopping and waterbox
-
-```javascript
+```js
 vacbot.run("GetWaterLevel"); // retrieve mopping water amount
-vacbot.run("SetWaterLevel", level); // Water level adjustment - value range: 1-4
+vacbot.run("SetWaterLevel", 2); // Water level adjustment - value range 1-4
 vacbot.run("GetWaterBoxInfo"); // indicates if waterbox is installed
 ```
 
 ### Various other commands
-
-```javascript
-vacbot.run("GetNetInfo");
-vacbot.run("EnableDoNotDisturb", "22:00", "08:00"); // 950 type devices
-vacbot.run("EnableDoNotDisturb"); // some other devices
+```js
+vacbot.run('GetError'); // 950 type models and maybe some other models
+vacbot.run("GetNetInfo"); // 950 type models and maybe some other models
+vacbot.run("GetSchedule");
 vacbot.run("DisableDoNotDisturb");
+vacbot.run("EnableDoNotDisturb", "22:00", "08:00"); // 950 type models
+vacbot.run("EnableDoNotDisturb"); // some other models
+// 0 = off, 1 = on
 vacbot.run("GetOnOff", "do_not_disturb");
 vacbot.run("GetOnOff", "continuous_cleaning");
 vacbot.run("GetOnOff", "silence_voice_report");
-vacbot.run("SetOnOff", "do_not_disturb", value); // 0 = off, 1 = on
-vacbot.run("SetOnOff", "continuous_cleaning", value); // 0 = off, 1 = on
-vacbot.run("SetOnOff", "silence_voice_report", value); // 0 = off, 1 = on
-vacbot.run("EnableAdvancedMode");
-vacbot.run("DisableAdvancedMode");
-vacbot.run("GetAdvancedMode");
-vacbot.run("GetSchedule");
-vacbot.run('GetError');
+vacbot.run("SetOnOff", "do_not_disturb", 1);
+vacbot.run("SetOnOff", "continuous_cleaning", 1);
+vacbot.run("SetOnOff", "silence_voice_report", 1);
+vacbot.run("GetAdvancedMode"); // 950 type models
+vacbot.run("EnableAdvancedMode"); // 950 type models
+vacbot.run("DisableAdvancedMode"); // 950 type models
 ```
 
-#### Auto empty station
-
-```javascript
+### Auto empty station
+```js
+// 0 = disabled, 1 = enabled
 vacbot.run("GetAutoEmpty"); // retrieve info if auto empty is enabled
-vacbot.run("SetAutoEmpty", value); // 0 = disabled, 1 = enabled
+vacbot.run("SetAutoEmpty", 1);
 ```
 
-#### Manual control
-
-Please note:
-- Each command is executed only 1 time by the Ecovacs API.
-- You must first execute another command before the command can be executed the next time.
-
-```javascript
+### Manual control
+```js
+// Each command is executed only 1 time by the Ecovacs API.
+// You must first execute another command before the command can be executed the next time
 vacbot.run("MoveBackward");
 vacbot.run("MoveLeft");
 vacbot.run("MoveRight");
