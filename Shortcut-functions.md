@@ -61,8 +61,7 @@ vacbot.run("PlaySound", 30);
 vacbot.playSound(30); // version >= 0.6.2
 // 950 type devices only
 vacbot.run("GetVolume");
-const volume = 7;
-vacbot.run("SetVolume", volume); // value range: 0-10
+vacbot.run("SetVolume", 7); // value range: 0-10
 ```
 
 ### Position
