@@ -5,6 +5,7 @@
 2. Start the app for retrieving map related info: 
 
 ```bash
+cd example
 node ./mapInfos.js | grep 'Last used area values'
 ```
 
@@ -18,9 +19,10 @@ LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
 
 5. Repeat step 3 for more custom areas
 
-### Full log output for map related information
+## Full log output for map related information
 
 ```bash
+cd example
 node ./mapInfos.js
 ```
 
