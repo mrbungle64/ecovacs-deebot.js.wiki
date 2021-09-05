@@ -19,13 +19,13 @@ vacbot.run("CustomArea", "start", map_position, cleanings);
 2. Start example app:
 
 ```bash
-node app2.js | grep 'LastUsedAreaValues'
+node ./mapInfo.js | grep 'LastUsedAreaValues'
 ```
 
-or
+or if you want to see the full log output
 
 ```bash
-NODE_ENV=dev node app2.js | grep 'LastUsedAreaValues'
+node ./mapInfo.js
 ```
 
 3. Start a custom cleaning from mobile app
