@@ -14,12 +14,12 @@ node ./mapInfos.js | grep 'Last used area values'
 4. Then the coordinates are output in the log. For example:
 
 ```
-LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
+Last used area values (x1,y1,x2,y2): -1895.000000,-479.000000,1351.000000,-1960.000000
 ```
 
 5. Repeat step 3 for more custom areas
 
-## Full log output for map related information
+## Full log output of map related information
 
 ```bash
 cd example
