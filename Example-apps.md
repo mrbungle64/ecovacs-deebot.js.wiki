@@ -8,19 +8,34 @@ npm install
 
 ## Files
 
-* app.js (deprecated)
-* **app2.js**
+* `app.js`: (basic functions)
+* `app2.js` (standard functions)
+* `mapInfos.js` (map related functions)
 
 ## Setup
 
-Add your Ecovacs account information to **app2.js** file
+Copy the `settings.js` file to the parent folder of the working directory
 
-* email / Ecovacs ID
-* password
-* [[country codes]]
+```bash
+cp -R example/settings.js ./../
+```
 
-```javascript
-const account_id = "email@domain.com";
-const password = "a1b2c3d4";
-const countrycode = 'DE';
+Add your Ecovacs account information to this file
+```js
+exports.ACCOUNT_ID = 'email@domain.com';
+exports.PASSWORD = 'a1b2c3d4';
+```
+
+Check also the country code and deviceNumber
+
+```js
+exports.COUNTRY_CODE = 'DE';
+exports.DEVICE_NUMBER = 0;
+```
+
+## Usage
+
+```js
+cd example
+node ./app2.js
 ```
