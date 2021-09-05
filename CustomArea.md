@@ -34,8 +34,8 @@ LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
 
 ### Full log output for map related information
 
-If you want to see the full log output for more map related information
-
 ```bash
 node ./mapInfos.js
 ```
+
+If you want to retrieve all information you have to [install](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Installation#dependencies) the [node-canvas](https://www.npmjs.com/package/canvas) library
