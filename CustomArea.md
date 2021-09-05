@@ -1,16 +1,13 @@
 # Usage
 
-## Command
+## Shortcut commands
 
 ```js
-vacbot.run("CustomArea", "start", map_position, cleanings);
+const boundaryCoordinates = "-3975,2280,-1930,4575"; // Example values
+const numberOfCleanings = 1;
+vacbot.run("CustomArea", "start", boundaryCoordinates, numberOfCleanings);
+vacbot.customArea(boundaryCoordinates, numberOfCleanings); // version >= 0.6.2
 ```
-
-### map_position
-* comma-separated list of exactly 4 position values for `x1,y1,x2,y2` (e.g. `-3975.000000,2280.000000,-1930.000000,4575.000000`)
-
-### cleanings
-* `1`, `2`
 
 ## Retrieve coordinates from log output
 
