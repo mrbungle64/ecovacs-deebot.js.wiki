@@ -14,9 +14,9 @@ vacbot.run("CustomArea", "start", map_position, cleanings);
 
 ## Retrieve coordinates from log output
 
-1. [Install](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps#installation) the library via GitHub and prepare the [example app](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
+1. [Install](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps#installation) the library via GitHub and prepare the [example apps](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
 
-2. Start example app:
+2. Start the app for retrieving map related info: 
 
 ```bash
 node ./mapInfo.js | grep 'LastUsedAreaValues'
