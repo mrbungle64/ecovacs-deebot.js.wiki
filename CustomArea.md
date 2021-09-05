@@ -14,7 +14,7 @@ vacbot.run("CustomArea", "start", map_position, cleanings);
 
 ## Retrieve coordinates from log output
 
-1. Install the library and prepare the [example app](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
+1. [Install](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Installation) the library and prepare the [example app](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
 
 2. Start example app:
 
