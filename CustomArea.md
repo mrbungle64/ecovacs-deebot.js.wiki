@@ -33,7 +33,7 @@ node ./mapInfo.js
 4. Then the coordinates are output in the log. For example:
 
 ```
-[...] LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
+LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
 ```
 
 5. Repeat step 3 for more custom areas
