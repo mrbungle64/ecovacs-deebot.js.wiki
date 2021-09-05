@@ -19,7 +19,7 @@ vacbot.run("CustomArea", "start", map_position, cleanings);
 2. Start the app for retrieving map related info: 
 
 ```bash
-node ./mapInfos.js | grep 'LastUsedAreaValues'
+node ./mapInfos.js | grep 'Last used area values'
 ```
 
 or if you want to see the full log output
