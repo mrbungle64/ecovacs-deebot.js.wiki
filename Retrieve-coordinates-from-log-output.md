@@ -24,6 +24,26 @@ Last used area values (x1,y1,x2,y2): -1895.000000,-479.000000,1351.000000,-1960.
 ```bash
 cd example
 node ./mapInfos.js
+...
+Last used area values (x1,y1,x2,y2): -1895.000000,-479.000000,1351.000000,-1960.000000
+Current map name: 1st floor
+Current map ID: 1694983192
+- Spot area 0 = Living room
+- Spot area 1 = Corridor
+- Spot area 8 = Study
+- Spot area 3 = Bathroom
+- Spot area 9 = Lounge
+
+Requesting position data
+
+Current spot area 0 = Living room
+Position (x,y): 102,-735
+Distance to charger (m): 1.1
+Charging position (x,y): 104,385
+Current spot area 0 = Living room
+Position (x,y): 102,-735
+Distance to charger (m): 1.1
+...
 ```
 
 If you want to retrieve all information you have to [install](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Installation#dependencies) the [node-canvas](https://www.npmjs.com/package/canvas) library
