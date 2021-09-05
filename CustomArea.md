@@ -22,12 +22,6 @@ vacbot.run("CustomArea", "start", map_position, cleanings);
 node ./mapInfos.js | grep 'Last used area values'
 ```
 
-or if you want to see the full log output
-
-```bash
-node ./mapInfos.js
-```
-
 3. Start a custom cleaning from mobile app
 
 4. Then the coordinates are output in the log. For example:
@@ -37,3 +31,11 @@ LastUsedAreaValues: -4498.000000,-1935.000000,-2814.000000,-3412.000000
 ```
 
 5. Repeat step 3 for more custom areas
+
+### Full log output for map related information
+
+If you want to see the full log output for more map related information
+
+```bash
+node ./mapInfos.js
+```
