@@ -24,6 +24,9 @@ Last used area values (x1,y1,x2,y2): -1895.000000,-479.000000,1351.000000,-1960.
 ```bash
 cd example
 node ./mapInfos.js
+```
+
+```
 ...
 Last used area values (x1,y1,x2,y2): -1895.000000,-479.000000,1351.000000,-1960.000000
 Current map name: 1st floor
