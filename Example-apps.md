@@ -17,7 +17,7 @@ npm install
 Copy the `settings.js` file to the parent folder of the working directory
 
 ```bash
-cp -R example/settings.js ./../
+cp example/settings.js ./../
 ```
 
 Add your Ecovacs account information to this file
