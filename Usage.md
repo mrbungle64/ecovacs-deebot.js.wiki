@@ -28,7 +28,7 @@ const countryCode = "de"; // If it doesn't appear to work try "ww", their world-
 const device_id = EcoVacsAPI.getDeviceId(nodeMachineId.machineIdSync(), deviceID);
 const continent = ecovacsDeebot.countries[countryCode.toUpperCase()].continent.toLowerCase();
 // Leave blank or use 'ecovacs.com' for Ecovacs login
-// or use 'yeedi.com' for yeedi login / available since version 0.8.3-alpha.2
+// or use 'yeedi.com' for yeedi login (available since version 0.8.3-alpha.2)
 const authDomain = '';
 
 let api = new EcoVacsAPI(device_id, countryCode, continent, authDomain);
