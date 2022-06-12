@@ -27,8 +27,11 @@ const deviceID = 0; // The first vacuum from your account
 const countryCode = "de"; // If it doesn't appear to work try "ww", their world-wide catchall.
 const device_id = EcoVacsAPI.getDeviceId(nodeMachineId.machineIdSync(), deviceID);
 const continent = ecovacsDeebot.countries[countryCode.toUpperCase()].continent.toLowerCase();
+// Leave blank or use 'ecovacs.com' for Ecovacs login
+// or use 'yeedi.com' for yeedi login
+const authDomain = '';
 
-let api = new EcoVacsAPI(device_id, countryCode, continent);
+let api = new EcoVacsAPI(device_id, countryCode, continent, authDomain);
 
 // The password_hash is an md5 hash of your Ecovacs password.
 const password_hash = EcoVacsAPI.md5(password);
