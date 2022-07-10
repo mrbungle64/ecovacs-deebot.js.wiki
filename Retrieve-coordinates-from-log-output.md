@@ -2,11 +2,12 @@
 
 1. [Install](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps#installation) the library via GitHub and prepare the [example apps](https://github.com/mrbungle64/ecovacs-deebot.js/wiki/Example-apps)
 
-2. Start the app for retrieving map related info: 
+2. Start the app for retrieving map related info:
 
 ```bash
 cd example
-node ./mapInfos.js | grep 'Last used area values'
+node ./mapInfos.js | grep 'Last used area values' // For Ecovacs models
+node ./mapInfosYeedi.js | grep 'Last used area values' // For yeedi models
 ```
 
 3. Start a custom cleaning from mobile app
