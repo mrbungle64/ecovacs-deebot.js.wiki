@@ -11,7 +11,7 @@ vacbot.run("CustomArea", "start", boundaryCoordinates, numberOfCleanings);
 vacbot.customArea(boundaryCoordinates, numberOfCleanings); // version >= 0.6.2
 ```
 
-### For newer models (e.g. T8/N8/T9 series and also some yeedi models)
+### For newer models (e.g. N8/T8/T9 series and also some yeedi models)
 
 ```js
 const boundaryCoordinates = "-3975,2280,-1930,4575"; // Example values
