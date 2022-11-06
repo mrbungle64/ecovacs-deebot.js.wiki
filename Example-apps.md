@@ -35,7 +35,7 @@ exports.DEVICE_NUMBER = 0;
 
 ## Usage
 
-```js
+```bash
 cd example
 node ./app2.js
 ```
