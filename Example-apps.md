@@ -40,3 +40,9 @@ exports.DEVICE_NUMBER = 0; // 0 = first device, 1 = second device etc.
 cd example
 node ./app2.js
 ```
+
+### Debug output
+
+```bash
+NODE_ENV=dev node ./app2.js
+```
