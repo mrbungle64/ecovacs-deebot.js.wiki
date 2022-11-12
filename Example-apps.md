@@ -11,6 +11,7 @@ npm install
 * `app.js`: (basic functions)
 * `app2.js` (standard functions)
 * `mapInfos.js` (map related functions)
+* `mapInfosYeedi.js` (yeedi models)
 
 ## Setup
 
@@ -26,11 +27,11 @@ exports.ACCOUNT_ID = 'email@domain.com';
 exports.PASSWORD = 'a1b2c3d4';
 ```
 
-Check also the country code and deviceNumber
+Check also the country code and device number:
 
 ```js
 exports.COUNTRY_CODE = 'DE';
-exports.DEVICE_NUMBER = 0;
+exports.DEVICE_NUMBER = 0; // 0 = first device, 1 = second device etc.
 ```
 
 ## Usage
