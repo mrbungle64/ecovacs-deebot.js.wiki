@@ -11,7 +11,8 @@ npm install
 * `app.js`: (basic functions)
 * `app2.js` (standard functions)
 * `mapInfos.js` (map related functions)
-* `mapInfosYeedi.js` (yeedi models)
+* `mapDataObject.js` (map data object only, incl. map image)
+* `mapInfosYeedi.js` (map related functions for yeedi models)
 
 ## Setup
 
@@ -32,6 +33,7 @@ Check also the country code and device number:
 ```js
 exports.COUNTRY_CODE = 'DE';
 exports.DEVICE_NUMBER = 0; // 0 = first device, 1 = second device etc.
+exports.AUTH_DOMAIN = ''; // Can be left blank for Ecovacs - 'yeedi.com' for yeedi devices
 ```
 
 ## Usage
