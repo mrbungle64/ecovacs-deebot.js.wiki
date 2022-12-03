@@ -1,11 +1,9 @@
-# Befehle
-
 `SetUVCleaner(enable)`
 * `enable` = aktivieren ja/nein (`1`/`0`)
 * Beschreibung: aktiviert oder deaktiviert die UV-C-Lampe während des Reinigungsvorgangs (soll gegen Bakterien, Viren und Hausstaubmilben helfen)
 
 `SetHumidifierLevel(level, enable)`
-* `level` = zu erreichende Luftfeuchtigkeit in % (in der App: 45 = "Niedrigere Luftfeuchtigkeit", 55 = "Gemütlich", 65 = "Höhere Luftfeuchtigkeit")
+* `level` = zu erreichende Luftfeuchtigkeit in % (in der App: `45` = "Niedrigere Luftfeuchtigkeit", `55` = "Gemütlich", `65` = "Höhere Luftfeuchtigkeit")
 * `enable` = aktivieren ja/nein (`1`/`0`)
 * Beschreibung: Befeuchtet die Luft während des Reinigungsvorgangs
 * Erforderliches Zubehör: https://www.ecovacs.com/de/deebot-winbot-accessories/fog-free-humidification-module
