@@ -3,6 +3,8 @@ There are shortcut functions available to run actions on your bot.
 Please note that some shortcuts are not working on some models.
 This depends on the feature set of the device and also whether the function has been implemented (correctly) for the model.
 
+## Robot vacuum cleaner
+
 ### Cleaning
 
 ```js
@@ -150,4 +152,21 @@ vacbot.run("MoveBackward");
 vacbot.run("MoveLeft");
 vacbot.run("MoveRight");
 vacbot.run("MoveForward");
+```
+
+## Air Purifier
+
+```js
+vacbot.run("SetUVCleaner", enable);
+vacbot.run("SetHumidifierLevel", level, enable);
+vacbot.run("SetFreshenerLevel", level, enable);
+vacbot.run("SetAtmoLight", intensity);
+vacbot.run("SetBlueSpeaker", enable);
+vacbot.run("SetThreeModule", level, type, enable);
+vacbot.run("SinglePoint_V2", spotCoordinates);
+vacbot.run("Area_V2");
+vacbot.run("SetMapSet_V2", mapArray);
+vacbot.run("GetMapSet_V2");
+vacbot.run("Clean_V2", mode, action);
+vacbot.run("GetAirQuality");
 ```
