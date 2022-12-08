@@ -16,10 +16,12 @@ npm install
 
 ## Setup
 
-Copy the `settings.js` file to the parent folder of the working directory
+Copy the `settings.js.example` file to the parent folder of the working directory
+and then rename it to `deebotExampleSettings.js`.
 
 ```bash
-cp example/settings.js.example ./../deebotExampleSettings.js
+cp example/settings.js.example ./../
+mv ./../settings.js.example  ./../deebotExampleSettings.js
 ```
 
 Add your Ecovacs account information to this file
