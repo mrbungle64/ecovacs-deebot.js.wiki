@@ -5,15 +5,11 @@ This depends on the feature set of the device and also whether the function has 
 
 ## Robot vacuum cleaner
 
-### Cleaning
+### Basic cleaning functions
 
 ```js
 vacbot.run("Clean"); // auto clean
 vacbot.clean(); // version >= 0.6.2
-vacbot.run("Edge");
-vacbot.edge(); // version >= 0.6.2
-vacbot.run("Spot");
-vacbot.spot(); // version >= 0.6.2
 const areas = "0,7"; // Example values
 let boundaryCoordinates = "-3975,2280,-1930,4575"; // Example values
 const numberOfCleanings = 1;
@@ -169,4 +165,14 @@ vacbot.run("SetMapSet_V2", mapArray);
 vacbot.run("GetMapSet_V2");
 vacbot.run("Clean_V2", mode, action);
 vacbot.run("GetAirQuality");
+```
+
+## Deprecated
+
+```js
+
+vacbot.run("Edge");
+vacbot.edge(); // version >= 0.6.2
+vacbot.run("Spot");
+vacbot.spot(); // version >= 0.6.2
 ```
