@@ -87,7 +87,7 @@ For further information also check [[this|Map-data]] article
 
 ### Errors
 
-For a full dictionary of error codes see [here](https://github.com/mrbungle64/ecovacs-deebot.js/blob/master/library/errorCodes.js)
+For a full dictionary of error codes see [here](https://github.com/mrbungle64/ecovacs-deebot.js/blob/master/library/errorCodes.json)
 
 |Name|
 |-|
