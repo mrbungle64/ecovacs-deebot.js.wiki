@@ -76,28 +76,43 @@ Some of the commands are classified as experimental for now (e.g. `DeleteVirtual
 
 ```js
 const mapID = '1298761989'; // Example value
-// See "Please uncomment this code block if you want to use GetMaps cmd" (currently line 76)
-vacbot.run("GetMaps"); // retrieve map data
-vacbot.run("GetSpotAreas", mapID); // retrieve spot areas
-vacbot.run("GetVirtualBoundaries", mapID); // retrieve virtual boundaries
-vacbot.run("GetSpotAreaInfo", mapID, '0'); // retrieve various data for a spot area
-vacbot.run("RenameSpotArea", '2', '0', "Dressing room") // works only with a few models (e.g. OZMO 930)
+// Retrieve map data
+vacbot.run("GetCachedMapInfo");
+vacbot.run("GetMaps"); // GetMaps and GetCachedMapInfo are equal
+// Retrieve spot areas
+vacbot.run("GetSpotAreas", mapID);
+// Retrieve virtual boundaries
+vacbot.run("GetVirtualBoundaries", mapID);
+// Retrieve various data for a spot area
+vacbot.run("GetSpotAreaInfo", mapID, '0');
+// Retrieve various data for a virtual boundary
 const boundaryType = 'vw'; // vw = virtual wall, mw = no-mop-zone
-vacbot.run("GetVirtualBoundaryInfo", mapID, '0', boundaryType); // retrieve various data for a virtual boundary
-vacbot.run("DeleteVirtualBoundary", mapID, '0', boundaryType); // delete a virtual boundary
+vacbot.run("GetVirtualBoundaryInfo", mapID, '0', boundaryType);
+// Delete a virtual boundary
+vacbot.run("DeleteVirtualBoundary", mapID, '0', boundaryType);
+// Add a virtual boundary
 // boundaryCoordinates are passed as a string with a comma-separated
 // list of boundaries (x, y pairs), formatted like an array.
 boundaryCoordinates = "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"; // Example value
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
+// Deprecated
+vacbot.run("RenameSpotArea", '2', '0', "Dressing room") // works only with a few models (e.g. OZMO 930)
 ```
 
 #### Combined map data (recommended)
 ```js
-vacbot.run("GetMaps", true); // retrieve combined map data including map data
-vacbot.run("GetMaps", true, false); // retrieve combined map data without map image
-// Map image data
-vacbot.run('GetMapImage', mapID, 'outline'); // Get image data for specified map
-vacbot.run('GetMapImage', mapID, 'wifiHeatMap'); // Get image data for WiFi heat map
+// Retrieve combined map data including map data
+vacbot.run("GetMaps", true);
+vacbot.run("GetMaps", true, true);
+// Retrieve combined map data without map image
+vacbot.run("GetMaps", true, false);
+// Retrieve Map image data only
+// Get image data for specified map
+vacbot.run('GetMapImage', mapID, 'outline');
+// Get image data for WiFi heat map
+vacbot.run('GetMapImage', mapID, 'wifiHeatMap');
+// You can also use GetCachedMapInfo instead of GetMaps
+// and GetMapInfo instead of GetMapImage
 ```
 
 ### Vacuum power
