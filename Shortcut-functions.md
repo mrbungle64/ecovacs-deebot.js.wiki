@@ -99,21 +99,24 @@ vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
 vacbot.run("RenameSpotArea", '2', '0', "Dressing room") // works only with a few models (e.g. OZMO 930)
 ```
 
-#### Combined map data (recommended)
+##### Combined map data
 ```js
 // Retrieve combined map data including map data
 vacbot.run("GetMaps", true);
 vacbot.run("GetMaps", true, true);
 // Retrieve combined map data without map image
 vacbot.run("GetMaps", true, false);
-// Retrieve Map image data only
+```
+##### Retrieve Map image data only
+
+```js
 // Get image data for specified map
 vacbot.run('GetMapImage', mapID, 'outline');
 // Get image data for WiFi heat map
 vacbot.run('GetMapImage', mapID, 'wifiHeatMap');
-// You can also use GetCachedMapInfo instead of GetMaps
-// and GetMapInfo instead of GetMapImage
 ```
+
+You can also use `GetCachedMapInfo` instead of `GetMaps` and `GetMapInfo` instead of `GetMapImage`
 
 ### Vacuum power
 ```js
