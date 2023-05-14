@@ -9,6 +9,7 @@ This depends on the feature set of the device and also whether the function has 
 
 ```js
 vacbot.run("Clean"); // auto clean
+vacbot.run("Clean_V2"); // auto clean for V2 models
 vacbot.clean(); // version >= 0.6.2
 const areas = "0,7"; // Example values
 let boundaryCoordinates = "-3975,2280,-1930,4575"; // Example values
@@ -95,8 +96,6 @@ vacbot.run("DeleteVirtualBoundary", mapID, '0', boundaryType);
 // list of boundaries (x, y pairs), formatted like an array.
 boundaryCoordinates = "[-1072,-3142,-1072,-4240,1349,-4240,1349,-3142]"; // Example value
 vacbot.run("AddVirtualBoundary", mapID, boundaryCoordinates, boundaryType);
-// Deprecated
-vacbot.run("RenameSpotArea", '2', '0', "Dressing room") // works only with a few models (e.g. OZMO 930)
 ```
 
 ##### Combined map data
@@ -124,11 +123,11 @@ vacbot.run("GetCleanSpeed"); // retrieve vacuum power value
 vacbot.run("SetCleanSpeed", 2); // Power adjustment - value range 1-4 (but varies from model to model)
 ```
 
-### Mopping and waterbox
+### Mopping and water box
 ```js
 vacbot.run("GetWaterLevel"); // retrieve mopping water amount
 vacbot.run("SetWaterLevel", 2); // Water level adjustment - value range 1-4
-vacbot.run("GetWaterBoxInfo"); // indicates if waterbox is installed
+vacbot.run("GetWaterBoxInfo"); // indicates if water box is installed
 ```
 
 ### Various other commands
@@ -193,4 +192,112 @@ vacbot.run("Edge");
 vacbot.edge(); // version >= 0.6.2
 vacbot.run("Spot");
 vacbot.spot(); // version >= 0.6.2
+vacbot.run("RenameSpotArea", '2', '0', "Dressing room") // works only with a few models (e.g. OZMO 930)
 ```
+
+# More or less full list of commands
+
+* AddMapVirtualBoundary
+* Charge
+* Clean
+* Clean_V2
+* CustomArea
+* CustomArea_V2
+* DeleteMapVirtualBoundary
+* DisableContinuousCleaning
+* DisableDoNotDisturb
+* Drying
+* Edge
+* EmptyDustBin
+* EnableContinuousCleaning
+* EnableDoNotDisturb
+* GetAICleanItemState
+* GetAIMap
+* GetAdvancedMode
+* GetAirDrying
+* GetAutoEmpty
+* GetBatteryState
+* GetBorderSpin
+* GetCachedMapInfo
+* GetCarpetPressure
+* GetChargeState
+* GetCleanCount
+* GetCleanLogs
+* GetCleanPreference
+* GetCleanSpeed
+* GetCleanState
+* GetCleanState_V2
+* GetCleanSum
+* GetContinuousCleaning
+* GetDoNotDisturb
+* GetDusterRemind
+* GetError
+* GetLifeSpan
+* GetMajorMap
+* GetMapInfo
+* GetMapInfo_V2
+* GetMapInfo_V2_Yeedi
+* GetMapSet
+* GetMapSet_V2
+* GetMapSpotAreaInfo
+* GetMapSpotAreas
+* GetMapSpotAreas_V2
+* GetMapState
+* GetMapTrace_V2
+* GetMapVirtualBoundaries
+* GetMapVirtualBoundaries_V2
+* GetMapVirtualBoundaryInfo
+* GetMapTrace
+* GetMinorMap
+* GetMultiMapState
+* GetNetInfo
+* GetPosition
+* GetRecognization
+* GetSchedule
+* GetSchedule_V2
+* GetSleepStatus
+* GetStationState
+* GetStationInfo
+* GetSweepMode
+* GetTrueDetect
+* GetVolume
+* GetWashInterval
+* GetWaterInfo
+* GetVoiceAssistantState
+* HostedCleanMode
+* MapPoint_V2
+* Move
+* MoveBackward
+* MoveForward
+* MoveLeft
+* MoveRight
+* MoveTurnAround
+* Pause
+* PlaySound
+* Relocate
+* ResetLifeSpan
+* Resume
+* SetAdvancedMode
+* SetAirDrying
+* SetAutoEmpty
+* SetBorderSpin
+* SetCarpetPressure
+* SetCleanCount
+* SetCleanPreference
+* SetCleanSpeed
+* SetDoNotDisturb
+* SetDusterRemind
+* SetMapSet
+* SetMapSet
+* SetRecognization
+* SetSweepMode
+* SetTrueDetect
+* SetVoiceAssistantState
+* SetVolume
+* SetWashInterval
+* SetWaterLevel
+* Spot
+* SpotArea
+* SpotArea_V2
+* Stop
+* Washing
