@@ -49,5 +49,6 @@ node ./app2.js
 ### Debug output
 
 ```bash
+cd example
 NODE_ENV=dev node ./dumpIncomingMessages.js
 ```
