@@ -13,6 +13,8 @@ npm install
 * `mapInfos.js` (map related functions)
 * `mapDataObject.js` (map data object only, incl. map image)
 * `mapInfosYeedi.js` (map related functions for yeedi models)
+* `airPurifier.js` (AIRBOT Z1 functions)
+* `dumpIncomingMessages.js` (Output of incoming messages)
 
 ## Setup
 
@@ -47,5 +49,5 @@ node ./app2.js
 ### Debug output
 
 ```bash
-NODE_ENV=dev node ./app2.js
+NODE_ENV=dev node ./dumpIncomingMessages.js
 ```
