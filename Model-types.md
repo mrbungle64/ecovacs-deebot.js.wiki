@@ -26,7 +26,11 @@
 * Deebot OZMO T5
 * Deebot OZMO T8 series
 * Deebot OZMO T9 series
+* Deebot T10 series
+* Deebot T20 series
 * Deebot N3 MAX
 * Deebot N7
 * Deebot N8 series
 * Deebot U2 series
+* Deebot X1 series
+* Deebot X2 series
