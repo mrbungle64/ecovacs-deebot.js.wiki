@@ -1,6 +1,10 @@
-## Non 950 type models
+***
 
-### XMPP (`eco-legacy`)
+**Note: No guarantee of completeness or correctness**
+
+***
+
+## XMPP (`eco-legacy`)
 
 * Deebot Slim 2
 * Deebot M88
@@ -9,7 +13,7 @@
 * Deebot OZMO 610 Series
 * Deebot OZMO 930
 
-### MQTT/XML (`eco-ng`)
+## MQTT/XML (`eco-ng`)
 
 * Deebot 600 Series
 * Deebot 710 series
@@ -17,9 +21,7 @@
 * Deebot OZMO Slim 10
 * Deebot OZMO 900 series
 
-## 950 type models
-
-### MQTT/JSON (`eco-ng`)
+## MQTT/JSON (`eco-ng`)
 
 * Deebot OZMO 950
 * Deebot OZMO 920
@@ -34,3 +36,5 @@
 * Deebot U2 series
 * Deebot X1 series
 * Deebot X2 series
+* AIRBOT Z1
+* GOAT G1
