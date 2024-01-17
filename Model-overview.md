@@ -33,6 +33,8 @@
 * Deebot N3 MAX
 * Deebot N7
 * Deebot N8 series
+* Deebot N9
+* Deebot N10 series
 * Deebot U2 series
 * Deebot X1 series
 * Deebot X2 series
