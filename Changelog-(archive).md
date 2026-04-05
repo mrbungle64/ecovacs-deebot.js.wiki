@@ -1,5 +1,62 @@
 ## Changelog
 
+### 0.8.3
+* Added initial support for yeedi login
+* and also for a few models
+  * yeedi k650
+  * yeedi 2 hybrid
+  * yeedi vac hybrid
+  * yeedi mop station
+* Added CurrentStats event for XMPP devices
+* Added commands for air drying the wiper blades
+* Added 'donotClean' for CustomArea_V2 command
+* Bumped canvas to 2.9.3
+* Some minor improvements
+
+### 0.8.2
+* Added Deebot T10 series
+* Some minor improvements
+
+### 0.8.1
+* Handle FwBuryPoint messages (e.g. T8/T9 series, experimental)
+* Handle some additional events (e.g. T8/T9 series)
+* Added commands to enable/disable Clean Preference (e.g. T8/T9 series)
+* Some fixes and improvements
+* Updated dependencies
+
+### 0.8.0
+* (m8schmit) Added types for TypeScript
+* Lots of code documentation
+* Lots of code improvements
+* Added some new models to config
+* Added unit care to LifeSpan components
+* Added current spot area name to the events
+* Implemented getCleanCount/setCleanCount command
+* Add CurrentSpotAreas and CurrentCustomAreaValues events
+* Some fixes
+* Updated dependencies
+
+### 0.7.2
+* Bumped mqtt to 4.3.6
+* Stability improvements
+* A lot of code refactoring
+* Bumped several dependencies
+* Switched to axios
+
+### 0.7.1
+* Bumped mqtt to 4.3.4
+* Bumped xmldom to 0.8.0
+* Bumped follow-redirects to 1.14.7 (fix for CVE-2022-0155)
+
+### 0.7.0
+* Breaking change: Bumped required Node.js version to 12.x
+* Added some new models
+* Implement ContinuousCleaning and ContinuousCleaning commands (950 type models)
+* Start implementing V2 commands (e.g. T8 and T9 series)
+* Some minor changes and improvements
+* Fix for Deebot 710 series
+* Added Deebot X1 series
+
 ### 0.6.8
 * Some minor changes and improvements
 * Added Deebot 500
