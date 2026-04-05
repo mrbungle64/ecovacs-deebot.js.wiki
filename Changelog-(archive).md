@@ -1,5 +1,40 @@
 ## Changelog
 
+### 0.9.5
+* Added GoToPosition shortcut function (e.g. T8, T9 and X1 series)
+* Fix AirDryingStart and AirDryingStop commands
+
+### 0.9.4
+* Fix API call for countries with continent "WW"
+
+### 0.9.3
+* Switched to new endpoint for ecouser API
+* Added several commands and events for X1 series (and also maybe other models)
+  * e.g. HostedCleanMode, StationState, Washing, Drying, WashIntervalState, AICleanItemState
+* Several other improvements and optimizations
+  * e.g. added air freshener life span component and the Generic command
+
+### 0.9.2
+* Some improvements for auto empty station, dnd mode, cleaning logs, mopping modes
+* Handle cleaning incoming sequence and preference for each spot area
+* Improved disconnecting from the MQTT server
+* Improved logging (dev environment)
+* Some other improvements and fixes
+
+### 0.9.1
+* (bhuebschen) Added some commands for T9 series and yeedi mop station
+* (bhuebschen) Implemented cleaning log call for T9 based models
+* (bhuebschen) Added numerous commands for AIRBOT Z1 (Air Purifier)
+* Added MapPoint_V2 shortcut command for T9 based models
+* Added round mops to models dictionary
+
+### 0.9.0
+* Breaking change: Bump minimum required version of Node.js to 14.x
+* (apfelnutzer) Added handling for the air drying message (yeedi Mop Station)
+* Bugfix issue #219
+* Added some error codes
+* Bump dependencies (incl. fix for CVE-2022-39353)
+
 ### 0.8.3
 * Added initial support for yeedi login
 * and also for a few models
