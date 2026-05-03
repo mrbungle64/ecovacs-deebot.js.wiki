@@ -1,9 +1,5 @@
 ## Changelog
 
-### 0.9.5
-* Added GoToPosition shortcut function (e.g. T8, T9 and X1 series)
-* Fix AirDryingStart and AirDryingStop commands
-
 ### 0.9.4
 * Fix API call for countries with continent "WW"
 
