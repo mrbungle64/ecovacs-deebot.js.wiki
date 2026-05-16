@@ -1,4 +1,4 @@
-| Device Class (Key) | Name | Device Type | Type | Support Tier |
+| Device Class | Name | Device Type | Type | Support Tier |
 | :--- | :--- | :--- | :--- | :--- |
 | vi829v | DEEBOT OZMO 920 | Vacuum Cleaner | 950 | 🟢 Active |
 | x5d34r | DEEBOT OZMO T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
