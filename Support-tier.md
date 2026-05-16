@@ -8,7 +8,7 @@
 | 99fqkn | Z1 Air Quality Monitor | Air Quality Monitor | aqMonitor | 🟢 Active |
 | eazo2f | DEEBOT OZMO 920/950 | Vacuum Cleaner | 950 | 🟢 Active |
 | yna5xi | DEEBOT OZMO 950 Series | Vacuum Cleaner | 950 | 🟢 Active |
-| 9rft3c | DEEBOT OZMO T5 | Vacuum Cleaner | 950 | 🟢 Active |
+| 9rft3c | DEEBOT OZMO T5 | Vacuum Cleaner | 950 | 🟡 Community |
 | 55uoqe | DEEBOT MINI | Vacuum Cleaner | mini | 🟡 Community |
 | jtmf04 | DEEBOT T10 | Vacuum Cleaner | T10 | 🟡 Community |
 | rss8xk | DEEBOT T10 PLUS | Vacuum Cleaner | T10 | 🟡 Community |
@@ -62,8 +62,8 @@
 | c2of2s | DEEBOT N9+ | Vacuum Cleaner | N8 | 🟡 Community |
 | zg6qbz | DEEBOT NEO 3.0 OMNI | Vacuum Cleaner | T10 | 🟡 Community |
 | zjavof | DEEBOT NEO+ | Vacuum Cleaner | T10 | 🟡 Community |
-| h18jkh | DEEBOT OZMO T8 | Vacuum Cleaner | T8 | 🟢 Active |
-| b742vd | DEEBOT OZMO T8 | Vacuum Cleaner | T8 | 🟢 Active |
+| h18jkh | DEEBOT OZMO T8 | Vacuum Cleaner | T8 | 🟡 Community |
+| b742vd | DEEBOT OZMO T8 | Vacuum Cleaner | T8 | 🟡 Community |
 | 7n95dm | DEEBOT OZMO T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
 | dqcneu | DEEBOT OZMO T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
 | sa4tf7 | DEEBOT OZMO T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
@@ -72,9 +72,9 @@
 | npu3pt | DEEBOT OZMO T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
 | q6pew4 | DEEBOT OZMO T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
 | w16crm | DEEBOT OZMO T8 AIVI+ | Vacuum Cleaner | T8 | 🟢 Active |
-| 0bdtzz | DEEBOT OZMO T8 PURE | Vacuum Cleaner | T8 | 🟢 Active |
-| fqxoiu | DEEBOT OZMO T8+ | Vacuum Cleaner | T8 | 🟢 Active |
-| 55aiho | DEEBOT OZMO T8+ | Vacuum Cleaner | T8 | 🟢 Active |
+| 0bdtzz | DEEBOT OZMO T8 PURE | Vacuum Cleaner | T8 | 🟡 Community |
+| fqxoiu | DEEBOT OZMO T8+ | Vacuum Cleaner | T8 | 🟡 Community |
+| 55aiho | DEEBOT OZMO T8+ | Vacuum Cleaner | T8 | 🟡 Community |
 | p1jij8 | DEEBOT T20 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | m4xnd8 | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | ohjbzz | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
@@ -125,7 +125,7 @@
 | mezar1 | DEEBOT T50 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | nxeux7 | DEEBOT T50 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | qg1d6t | DEEBOT T50 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
-| wgxm70 | DEEBOT T8 | Vacuum Cleaner | T8 | 🟢 Active |
+| wgxm70 | DEEBOT T8 | Vacuum Cleaner | T8 | 🟡 Community |
 | bs40nz | DEEBOT T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
 | 5089oy | DEEBOT T8 AIVI | Vacuum Cleaner | T8 | 🟢 Active |
 | tpnwyu | DEEBOT T8 AIVI + | Vacuum Cleaner | T8 | 🟢 Active |
@@ -164,10 +164,10 @@
 | 12baap | DEEBOT U2 PRO | Vacuum Cleaner | U2 | 🟡 Community |
 | u4h1uk | DEEBOT U2 PRO | Vacuum Cleaner | U2 | 🟡 Community |
 | zjna8m | DEEBOT U2 SE | Vacuum Cleaner | U2 | 🟡 Community |
-| 3yqsch | DEEBOT X1 | Vacuum Cleaner | X1 | 🟢 Active |
+| 3yqsch | DEEBOT X1 | Vacuum Cleaner | X1 | 🟡 Community |
 | 8onkgl | DEEBOT X1 Turbo | Vacuum Cleaner | X1 | 🟢 Active |
 | s523z1 | DEEBOT X1 Turbo | Vacuum Cleaner | X1 | 🟢 Active |
-| n4gstt | DEEBOT X1 PLUS | Vacuum Cleaner | X1 | 🟢 Active |
+| n4gstt | DEEBOT X1 PLUS | Vacuum Cleaner | X1 | 🟡 Community |
 | 8bja83 | DEEBOT X1 Omni | Vacuum Cleaner | X1 | 🟡 Community |
 | 1b23du | DEEBOT X1 OMNI | Vacuum Cleaner | X1 | 🟡 Community |
 | 1vxt52 | DEEBOT X1 OMNI | Vacuum Cleaner | X1 | 🟡 Community |
@@ -212,7 +212,6 @@
 | h041es | yeedi vac hybrid | Vacuum Cleaner | yeedi | 🟡 Community |
 | 04z443 | yeedi vac max | Vacuum Cleaner | yeedi | 🟡 Community |
 | mnx7f4 | yeedi vac station | Vacuum Cleaner | yeedi | 🟡 Community |
-| u5vcmk | yeedi vac | Vacuum Cleaner | yeedi | 🟡 Community |
 | 5xu9h3 | GOAT G1 | Lawn Mower | lawnMower | 🟡 Community |
 | itk04l | GOAT G1 | Lawn Mower | lawnMower | 🟡 Community |
 | guzput | GOAT G1-800 | Lawn Mower | lawnMower | 🟡 Community |
@@ -236,21 +235,22 @@
 | neiwny | DEEBOT GOAT A1600 RTK | Lawn Mower | lawnMower | 🟡 Community |
 | wwswjm | GOAT A3000 LiDAR Pro | Lawn Mower | lawnMower | 🟡 Community |
 | xmp9ds | DEEBOT GOAT A1600 RTK | Lawn Mower | lawnMower | 🟡 Community |
+| 115 | DEEBOT OZMO/PRO 930 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
+| 123 | DEEBOT Slim2 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
+| 126 | DEEBOT N79 | Vacuum Cleaner | legacy | 🔴 Legacy |
+| 130 | DEEBOT OZMO 610 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
+| 155 | DEEBOT N79S/SE | Vacuum Cleaner | legacy | 🔴 Legacy |
+| 159 | DEEBOT OZMO 601 | Vacuum Cleaner | legacy | 🔴 Legacy |
+| 165 | DEEBOT N79T/W | Vacuum Cleaner | legacy | 🔴 Legacy |
 | 3ab24g | yeedi K650 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | 09m4bu | yeedi K650 | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 123 | DEEBOT Slim2 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
 | 02uwxm | DEEBOT OZMO Slim10 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 126 | DEEBOT N79 | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 155 | DEEBOT N79S/SE | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 165 | DEEBOT N79T/W | Vacuum Cleaner | legacy | 🔴 Legacy |
 | vsc5ia | DEEBOT 500 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | emzppx | DEEBOT 501 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | r8ead0 | DEEBOT 502 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | 9akc61 | DEEBOT 505 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | dl8fht | DEEBOT 600 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
 | 16wdph | DEEBOT 661 | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 159 | DEEBOT OZMO 601 | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 130 | DEEBOT OZMO 610 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
 | uv242z | DEEBOT 710 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | jr3pqa | DEEBOT 711 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | d0cnel | DEEBOT 711s | Vacuum Cleaner | legacy | 🔴 Legacy |
@@ -259,5 +259,5 @@
 | y79a7u | DEEBOT OZMO 900 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
 | 2pv572 | DEEBOT OZMO 905 | Vacuum Cleaner | legacy | 🔴 Legacy |
 | aqdd5p | DEEBOT OZMO 905 | Vacuum Cleaner | legacy | 🔴 Legacy |
-| 115 | DEEBOT OZMO/PRO 930 Series | Vacuum Cleaner | legacy | 🔴 Legacy |
 | gd4uut | DEEBOT OZMO 960 | Vacuum Cleaner | legacy | 🔴 Legacy |
+| u5vcmk | yeedi vac | Vacuum Cleaner | yeedi | 🔴 Legacy |
