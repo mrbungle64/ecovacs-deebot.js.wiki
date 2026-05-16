@@ -23,10 +23,10 @@
 | edoodo | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
 | m17zko | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
 | p1wg05 | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
-| 3gwbbm | Deebot N20 | Vacuum Cleaner | T10 | 🟡 Community |
-| 53qyvr | Deebot N20 | Vacuum Cleaner | T10 | 🟡 Community |
-| va8ygm | Deebot N20 | Vacuum Cleaner | T10 | 🟡 Community |
-| xw7zp9 | Deebot N20 | Vacuum Cleaner | T10 | 🟡 Community |
+| 3gwbbm | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
+| 53qyvr | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
+| va8ygm | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
+| xw7zp9 | DEEBOT N20 | Vacuum Cleaner | T10 | 🟡 Community |
 | buom7k | DEEBOT N20 PLUS | Vacuum Cleaner | T10 | 🟡 Community |
 | i35yb6 | DEEBOT N20 PLUS | Vacuum Cleaner | T10 | 🟡 Community |
 | 9kpees | DEEBOT N20 PLUS | Vacuum Cleaner | T10 | 🟡 Community |
@@ -86,9 +86,9 @@
 | viq3mw | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | x9ugz3 | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | yi396x | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
-| cgm9ex | Deebot T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
-| dzuvdj | Deebot T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
-| uuu4n6 | Deebot T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
+| cgm9ex | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
+| dzuvdj | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
+| uuu4n6 | DEEBOT T20 Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | 9ku8nu | DEEBOT T20e OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | py3qif | DEEBOT T20e OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | z4lvk7 | DEEBOT T30 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
@@ -96,9 +96,9 @@
 | 4vhygi | DEEBOT T30 PRO OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | 3w7j5e | DEEBOT T30 PRO OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | tlthqk | DEEBOT T30 PRO OMNI | Vacuum Cleaner | T20 | 🟡 Community |
-| 36hdj8 | Deebot T30C Gen2 | Vacuum Cleaner | T20 | 🟡 Community |
-| 6q3rfp | Deebot T30C Gen2 | Vacuum Cleaner | T20 | 🟡 Community |
-| kl54s5 | Deebot T30C Gen2 | Vacuum Cleaner | T20 | 🟡 Community |
+| 36hdj8 | DEEBOT T30C Gen2 | Vacuum Cleaner | T20 | 🟡 Community |
+| 6q3rfp | DEEBOT T30C Gen2 | Vacuum Cleaner | T20 | 🟡 Community |
+| kl54s5 | DEEBOT T30C Gen2 | Vacuum Cleaner | T20 | 🟡 Community |
 | 8tyt2y | DEEBOT T30S | Vacuum Cleaner | T20 | 🟡 Community |
 | eqmf84 | DEEBOT T30S | Vacuum Cleaner | T20 | 🟡 Community |
 | 4bdkrs | DEEBOT T30S COMBO | Vacuum Cleaner | T20 | 🟡 Community |
@@ -119,7 +119,7 @@
 | k1lgm7 | DEEBOT T30S Pro Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | qnkybo | DEEBOT T30S Pro Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | xztz07 | DEEBOT T30S Pro Omni | Vacuum Cleaner | T20 | 🟡 Community |
-| 8n0t5d | Deebot T30S Pro Omni | Vacuum Cleaner | T20 | 🟡 Community |
+| 8n0t5d | DEEBOT T30S Pro Omni | Vacuum Cleaner | T20 | 🟡 Community |
 | 2kuxj0 | DEEBOT T50 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | fd60kt | DEEBOT T50 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
 | mezar1 | DEEBOT T50 OMNI | Vacuum Cleaner | T20 | 🟡 Community |
